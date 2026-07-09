@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block main_class %}home{% endblock %}
+{% block inner_class %}home-inner{% endblock %}
+{% block body %}
+  <section class="hero">
+    <p class="hero__eyebrow">Enterprise AI Governance Academy</p>
+    <h1>{{ site.tagline }}</h1>
+    <p>A consulting-grade handbook for the people accountable for AI in regulated
+       enterprises — CDOs, Chief AI Officers, risk and compliance leaders, enterprise
+       architects, and the advisors who serve them. Every substantive claim is tagged by
+       provenance so you always know whether you are reading a regulatory requirement, an
+       official standard, established industry practice, or considered opinion.</p>
+  </section>
+
+  <h2 style="font-size:var(--step-1);margin:0 0 var(--sp-4)">Start with a learning path</h2>
+  <div class="paths">
+    {% for lp in learning_paths %}
+    <div class="path-card">
+      <h3>{{ lp.title }}</h3>
+      <p>{{ lp.for }}</p>
+      <ol>
+        {% for s in lp.steps %}
+          {% set ch = chapter_lookup.get(s) %}
+          {% if ch %}<li>{% if ch.status=='published' %}<a href="{{ root }}chapters/{{ s }}.html">{{ ch.title }}</a>{% else %}{{ ch.title }} <em>(soon)</em>{% endif %}</li>{% endif %}
+        {% endfor %}
+      </ol>
+    </div>
+    {% endfor %}
+  </div>
+
+  <h2 style="font-size:var(--step-1);margin:var(--sp-6) 0 var(--sp-4)">The full handbook</h2>
+  <div class="parts-index">
+    {% for part in nav %}
+    <div class="part-block">
+      <div class="part-block__head">
+        <span class="part-block__roman">{{ part.roman }}</span>
+        <span class="part-block__title">{{ part.title }}</span>
+      </div>
+      {% if part.chapters %}
+      <ul>
+        {% for ch in part.chapters %}
+        <li class="{{ 'planned' if ch.status != 'published' else '' }}">
+          <span class="num">{{ ch.num }}</span>
+          {% if ch.status == 'published' %}<a href="{{ root }}chapters/{{ ch.slug }}.html">{{ ch.title }}</a>{% else %}{{ ch.title }}{% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}<ul><li class="planned">In preparation</li></ul>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+{% endblock %}

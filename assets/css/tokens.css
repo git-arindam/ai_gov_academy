@@ -1,0 +1,103 @@
+/* =====================================================================
+   Enterprise AI Governance Academy — Design Tokens
+   Identity: "engineered technical dossier" — IBM Plex family, institutional
+   slate with a single deep-teal authority accent and an amber "control"
+   signal reserved for governance callouts. Deliberately not the
+   cream + serif-display + terracotta AI-docs default.
+   Theming is driven by [data-theme="light|dark"] on <html>.
+   ===================================================================== */
+
+:root {
+  --font-display: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-body:    "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-serif:   "IBM Plex Serif", Georgia, serif;
+  --font-mono:    "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+
+  /* Type scale — 1.200 minor third on a 16px base */
+  --step--1: 0.833rem;
+  --step-0:  1rem;
+  --step-1:  1.2rem;
+  --step-2:  1.44rem;
+  --step-3:  1.728rem;
+  --step-4:  2.074rem;
+  --step-5:  2.488rem;
+
+  --lh-tight: 1.2;
+  --lh-snug:  1.4;
+  --lh-body:  1.7;
+
+  --sp-1: 0.25rem;  --sp-2: 0.5rem;  --sp-3: 0.75rem; --sp-4: 1rem;
+  --sp-5: 1.5rem;   --sp-6: 2rem;    --sp-7: 3rem;    --sp-8: 4rem;
+
+  --sidebar-w: 310px;
+  --toc-w: 236px;
+  --content-max: 47rem;
+  --radius: 6px;
+  --radius-sm: 4px;
+
+  --dur: 180ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* LIGHT — a cool technical paper, not warm cream */
+:root,
+[data-theme="light"] {
+  --bg:            #f5f6f8;
+  --bg-raised:     #ffffff;
+  --bg-sunken:     #eceef2;
+  --border:        #d9dde4;
+  --border-strong: #c1c8d2;
+
+  --ink:    #161a21;
+  --ink-2:  #3b424e;
+  --ink-3:  #69717f;
+
+  --accent:      #0d6e6e;   /* deep teal — authority */
+  --accent-ink:  #063f3e;
+  --accent-soft: #d9ecec;
+
+  --control:      #94560a;  /* amber — governance signal */
+  --control-soft: #f6e7cd;
+
+  --danger:      #a12622;
+  --danger-soft: #f6dbd9;
+  --ok:          #2f6d3a;
+  --ok-soft:     #dcecdd;
+  --info:        #2b4a9b;
+  --info-soft:   #dde4f6;
+
+  --code-bg: #f0f2f5;
+  --shadow: 0 1px 2px rgba(16,22,34,.06), 0 8px 24px rgba(16,22,34,.06);
+  color-scheme: light;
+}
+
+/* DARK — deep ink, low glare for long reading */
+[data-theme="dark"] {
+  --bg:            #0e1116;
+  --bg-raised:     #161b22;
+  --bg-sunken:     #0b0e13;
+  --border:        #262d38;
+  --border-strong: #343d4a;
+
+  --ink:    #e6e9ee;
+  --ink-2:  #b7bec9;
+  --ink-3:  #7e8794;
+
+  --accent:      #4fd1c5;
+  --accent-ink:  #a7ede6;
+  --accent-soft: #10312f;
+
+  --control:      #e2a83c;
+  --control-soft: #392b0f;
+
+  --danger:      #e46f6c;
+  --danger-soft: #3a1a19;
+  --ok:          #71c67f;
+  --ok-soft:     #16301b;
+  --info:        #7d9be6;
+  --info-soft:   #182238;
+
+  --code-bg: #0b0e13;
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 28px rgba(0,0,0,.4);
+  color-scheme: dark;
+}

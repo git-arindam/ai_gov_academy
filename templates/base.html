@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ site.title }}{% endblock %}</title>
+  <meta name="description" content="{% block description %}{{ site.tagline }}{% endblock %}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ root }}assets/css/tokens.css">
+  <link rel="stylesheet" href="{{ root }}assets/css/main.css">
+  <link rel="stylesheet" href="{{ root }}assets/css/print.css">
+  {% block head_extra %}{% endblock %}
+</head>
+<body data-root="{{ root }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <button id="menu-toggle" class="iconbtn" aria-label="Toggle navigation">☰</button>
+    <a class="topbar__brand" href="{{ root }}index.html">
+      <span class="mark">EAIG</span>
+      <span class="name">{{ site.title }}</span>
+    </a>
+    <span class="topbar__spacer"></span>
+    <a class="iconbtn" href="{{ root }}glossary.html" aria-label="Glossary" title="Glossary">§</a>
+    <a class="iconbtn" href="{{ root }}references.html" aria-label="References" title="References">¶</a>
+    <button id="theme-toggle" class="iconbtn" aria-label="Toggle theme">☾</button>
+  </header>
+
+  <div class="scrim" aria-hidden="true"></div>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Chapters">
+      <div class="search-box">
+        <input id="search-input" type="search" placeholder="Search the handbook…" autocomplete="off" aria-label="Search">
+        <div id="search-results" class="search-results" role="listbox"></div>
+      </div>
+      <nav aria-label="Handbook contents">
+        {% for part in nav %}
+        <details class="nav-part" data-part="{{ part.id }}" {% if part.id == current_part %}open{% endif %}>
+          <summary class="nav-part__btn">
+            <span class="nav-part__roman">{{ part.roman }}</span>
+            <span class="nav-part__title">{{ part.title }}</span>
+            <span class="nav-part__chev">›</span>
+          </summary>
+          {% if part.chapters %}
+          <ul class="nav-part__list">
+            {% for ch in part.chapters %}
+            <li>
+              {% if ch.status == 'published' %}
+              <a href="{{ root }}chapters/{{ ch.slug }}.html" {% if ch.slug == current_slug %}aria-current="page"{% endif %}>
+                <span class="num">{{ ch.num }}</span><span>{{ ch.title }}</span>
+              </a>
+              {% else %}
+              <a class="is-planned" aria-disabled="true"><span class="num">{{ ch.num }}</span><span>{{ ch.title }}</span></a>
+              {% endif %}
+            </li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+        </details>
+        {% endfor %}
+      </nav>
+    </aside>
+
+    <main id="main" class="{% block main_class %}content{% endblock %}">
+      <div class="{% block inner_class %}content__inner{% endblock %}">
+        {% block body %}{% endblock %}
+      </div>
+    </main>
+
+    {% block toc %}{% endblock %}
+  </div>
+
+  <footer class="site-foot">
+    {{ site.title }} · Edition {{ site.edition }} · Generated {{ build_date }} ·
+    Content is provided for professional education and does not constitute legal advice.
+  </footer>
+
+  <script>window.EAIG_CHAPTERS = {{ chapters_json|safe }};</script>
+  <script src="{{ root }}assets/js/app.js"></script>
+  <script src="{{ root }}assets/js/search.js"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

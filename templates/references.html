@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}References · {{ site.title }}{% endblock %}
+{% block main_class %}reading{% endblock %}
+{% block inner_class %}reading-inner{% endblock %}
+{% block body %}
+  <p class="chapter-eyebrow">Knowledge base</p>
+  <h1>Official references</h1>
+  <p>Primary sources are regulators, standards bodies, and legal instruments; secondary
+     sources are analysis and commentary. Always verify against the primary source before
+     relying on a point in a live engagement.</p>
+  <h2 style="font-size:var(--step-1)">Primary sources</h2>
+  <ul class="ref-list">
+    {% for r in references if r.tier == 'primary' %}
+    <li><span class="tier">Primary</span> <a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.title }}</a> — {{ r.publisher }}, {{ r.year }}.</li>
+    {% endfor %}
+  </ul>
+  <h2 style="font-size:var(--step-1)">Secondary sources</h2>
+  <ul class="ref-list">
+    {% for r in references if r.tier == 'secondary' %}
+    <li><span class="tier">Secondary</span> <a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.title }}</a> — {{ r.publisher }}, {{ r.year }}.</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

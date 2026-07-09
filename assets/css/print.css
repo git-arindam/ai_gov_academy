@@ -1,0 +1,14 @@
+/* print.css — print-friendly / PDF export */
+@media print {
+  .topbar, .sidebar, .toc, .pager, .mark-read, .progress-widget,
+  #menu-toggle, .scrim, .search-box, .quiz__explain { display: none !important; }
+  .layout { display: block; max-width: none; }
+  .content, .reading, .home { padding: 0; max-width: none; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  a { color: #000; text-decoration: underline; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; color: #444; }
+  .admonition, .content pre, .part-block, .path-card { break-inside: avoid; border: 1px solid #bbb; }
+  .content h2, .content h3 { break-after: avoid; }
+  .prov { border: 1px solid #999; }
+  pre.mermaid { border: 1px solid #bbb; }
+}

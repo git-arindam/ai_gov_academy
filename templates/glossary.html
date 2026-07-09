@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Glossary · {{ site.title }}{% endblock %}
+{% block main_class %}reading{% endblock %}
+{% block inner_class %}reading-inner{% endblock %}
+{% block body %}
+  <p class="chapter-eyebrow">Knowledge base</p>
+  <h1>Glossary</h1>
+  <p>Canonical definitions. Each term is defined once and referenced consistently across
+     the handbook. Provenance indicates whether a definition is drawn from a regulation,
+     an official standard, or established practice.</p>
+  <div class="prov-legend">
+    <span><span class="prov prov-reg">Reg</span> Regulatory requirement</span>
+    <span><span class="prov prov-std">Std</span> Official standard</span>
+    <span><span class="prov prov-prac">Prac</span> Industry practice</span>
+    <span><span class="prov prov-opn">Opn</span> Opinion</span>
+    <span><span class="prov prov-acad">Acad</span> Academic</span>
+  </div>
+  <dl>
+    {% for t in terms %}
+    <div class="gloss-item" id="{{ t.slug }}">
+      <dt>{{ t.term }} <span class="prov prov-{{ t.provenance }}">{{ t.provenance }}</span></dt>
+      <dd>{{ t.definition }}</dd>
+      {% if t.see_also %}<div class="see">See also: {% for s in t.see_also %}<a href="#{{ s }}">{{ term_names.get(s, s) }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</div>{% endif %}
+    </div>
+    {% endfor %}
+  </dl>
+{% endblock %}

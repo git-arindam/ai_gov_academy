@@ -1,0 +1,20 @@
+# Render.com static site deployment
+# Build produces ./site which is served as static files.
+services:
+  - type: web
+    name: eaig-academy
+    runtime: static
+    buildCommand: "pip install -r requirements.txt && python build.py"
+    staticPublishPath: ./site
+    pullRequestPreviewsEnabled: true
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+    routes:
+      - type: rewrite
+        source: /glossary
+        destination: /glossary.html
+      - type: rewrite
+        source: /references
+        destination: /references.html

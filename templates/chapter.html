@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}{{ meta.title }} · {{ site.title }}{% endblock %}
+{% block description %}{{ meta.summary }}{% endblock %}
+
+{% block body %}
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ root }}index.html">Home</a> ›
+    Part {{ meta.part_roman }} · {{ meta.part_title }} ›
+    <span>{{ meta.num }}</span>
+  </nav>
+
+  <p class="chapter-eyebrow">Chapter {{ meta.num }}</p>
+  <h1>{{ meta.title }}</h1>
+
+  <div class="chapter-meta">
+    <span>{{ meta.reading_minutes }} min read</span>
+    <span class="dot">Updated {{ meta.updated }}</span>
+    <span class="dot">Status: {{ meta.status }}</span>
+    {% if meta.volatility %}<span class="dot">Volatility: {{ meta.volatility }}</span>{% endif %}
+  </div>
+
+  {{ content|safe }}
+
+  {% if meta.quiz %}
+  <h2 id="quiz">Quiz</h2>
+  <div id="quiz-mount" data-quiz="{{ meta.quiz }}"><p>Loading quiz…</p></div>
+  {% endif %}
+
+  <nav class="pager" aria-label="Chapter navigation">
+    {% if prev %}
+    <a class="prev" href="{{ root }}chapters/{{ prev.slug }}.html">
+      <span class="dir">‹ Previous</span><br><span class="ttl">{{ prev.title }}</span>
+    </a>
+    {% else %}<span style="flex:1"></span>{% endif %}
+    {% if next %}
+    <a class="next" href="{{ root }}chapters/{{ next.slug }}.html">
+      <span class="dir">Next ›</span><br><span class="ttl">{{ next.title }}</span>
+    </a>
+    {% else %}<span style="flex:1"></span>{% endif %}
+  </nav>
+{% endblock %}
+
+{% block toc %}
+<aside class="toc" aria-label="On this page">
+  <div class="progress-widget">
+    <div class="progress-widget__label"><span>Your progress</span><span class="progress-widget__count">0 / 0</span></div>
+    <div class="progress-bar"><div class="progress-bar__fill"></div></div>
+  </div>
+  <div class="toc__title">On this page</div>
+  <nav>{{ toc|safe }}</nav>
+  <button class="mark-read" data-slug="{{ meta.slug }}">Mark chapter as read</button>
+</aside>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ root }}assets/js/quiz.js"></script>
+<script type="module" src="{{ root }}assets/js/mermaid-loader.js"></script>
+{% endblock %}
