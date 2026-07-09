@@ -1,0 +1,41 @@
+questions:
+  - stem: "Which risk sits at LLM01 — the top of the OWASP Top 10 for LLM Applications (2025)?"
+    options:
+      - "Unbounded Consumption"
+      - "Prompt Injection"
+      - "Supply Chain"
+      - "System Prompt Leakage"
+    answer: 1
+    explanation: "LLM01 is Prompt Injection — the risk that untrusted input or retrieved content manipulates the model's behaviour. It is mitigated by segregating untrusted content, constraining actions, and validating output."
+  - stem: "What materially changed in the 2025 edition relative to 2023?"
+    options:
+      - "Nothing changed"
+      - "New entries like System Prompt Leakage (LLM07) and Vector & Embedding Weaknesses (LLM08) were added, and Excessive Agency was expanded"
+      - "The list shrank to five items"
+      - "It merged with the web Top 10"
+    answer: 1
+    explanation: "2025 added System Prompt Leakage and Vector & Embedding Weaknesses, expanded Excessive Agency, and folded older items (e.g., insecure plugin design, model theft) into Supply Chain and Excessive Agency — so a 2023 mapping is stale."
+  - stem: "How should the Top 10 be applied to a given system?"
+    options:
+      - "As a flat checklist scored equally"
+      - "As a prioritisation lens weighted by architecture (chat vs RAG vs agentic) and scored by reachability"
+      - "Only to agentic systems"
+      - "Only during procurement"
+    answer: 1
+    explanation: "The list is a prioritisation lens, not a flat checklist. Weight risks by architecture and score by reachability — which are actually exploitable in your stack — then fix the broadest exposures first."
+  - stem: "Improper Output Handling (LLM05) is dangerous mainly because…"
+    options:
+      - "It slows the model"
+      - "LLM output passed unvalidated into downstream systems can trigger injection/RCE — treat output as untrusted input"
+      - "It leaks the system prompt"
+      - "It increases token cost"
+    answer: 1
+    explanation: "If model output flows unvalidated into shells, queries, or rendering, it can cause injection or remote code execution. The control is to treat LLM output as untrusted input and validate before use."
+  - stem: "The chapter argues most LLM risks are addressed where?"
+    options:
+      - "By choosing a bigger model"
+      - "In the application and platform layers at runtime, not in the model itself"
+      - "In the training data alone"
+      - "In the legal contract"
+    answer: 1
+    explanation: "Most Top-10 risks are runtime application/platform problems — guardrails, access control, least privilege, rate limits — rather than properties fixable by swapping the model."

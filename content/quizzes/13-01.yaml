@@ -1,0 +1,41 @@
+questions:
+  - stem: "Under the EU AI Act, how is an AI credit-scoring model classified, and what is the bank's role if it built the model?"
+    options:
+      - "Limited risk; the bank is a deployer"
+      - "High-risk (Annex III creditworthiness); the bank is the provider"
+      - "Minimal risk; no role applies"
+      - "Prohibited; it cannot be built"
+    answer: 1
+    explanation: "Creditworthiness assessment is an explicit Annex III high-risk use case. A bank that builds the model is the provider and carries the full high-risk obligation set."
+  - stem: "The case argues the three regimes (EU AI Act, banking MRM, DPDP) should be handled how?"
+    options:
+      - "As three parallel compliance projects"
+      - "As one control set on the model lifecycle, built to the strictest constraint per control"
+      - "By complying only with the EU AI Act"
+      - "By ignoring DPDP outside India"
+    answer: 1
+    explanation: "The evidence each regime needs largely overlaps. Building one control set on the model lifecycle — to the strictest constraint per row — avoids triplicate, inconsistent evidence packs."
+  - stem: "Which single change satisfied EU human-oversight, banking effective-challenge, and DPDP explanation duties at once?"
+    options:
+      - "Retraining the model weekly"
+      - "Surfacing existing reason codes into the adverse-decision (decline) workflow"
+      - "Adding a new dashboard"
+      - "Switching cloud providers"
+    answer: 1
+    explanation: "The scorecard could already produce reason codes; wiring them into the decline workflow gave adjudicators a reason they could see and act on — satisfying all three regimes' oversight/explanation expectations with one change."
+  - stem: "For which control is India's DPDP the binding constraint in this case?"
+    options:
+      - "Technical documentation"
+      - "Validation rigour"
+      - "The algorithmic fairness assessment, consent, and breach notification (for an SDF)"
+      - "CE marking"
+    answer: 2
+    explanation: "DPDP binds hardest on the SDF fairness assessment, consent, and breach duties. The EU Act is strictest on documentation and human oversight; banking supervision on validation rigour."
+  - stem: "What makes human oversight 'real' in an adverse-credit-decision workflow?"
+    options:
+      - "A documented oversight policy"
+      - "A mechanism by which an adjudicator can see the decision reason and actually reverse the outcome"
+      - "An annual training session"
+      - "A sign-off checkbox with no reversal path"
+    answer: 1
+    explanation: "Oversight that cannot change an outcome is not oversight. Real oversight lets a human see the reason for an adverse decision and override it — a policy alone does not qualify."

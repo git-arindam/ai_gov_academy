@@ -1,0 +1,41 @@
+questions:
+  - stem: "Which two model-card sections does the chapter say do the real governance work?"
+    options:
+      - "Architecture and licence"
+      - "Out-of-scope uses and subgroup performance"
+      - "Author and date"
+      - "File size and format"
+    answer: 1
+    explanation: "Out-of-scope uses guard against a model being repurposed into an unvalidated use case; subgroup performance is where unfair behaviour hides. Together they turn a spec sheet into a governance artifact."
+  - stem: "Why is a model card described as high-leverage governance?"
+    options:
+      - "It replaces all testing"
+      - "One standardised card makes a model legible to risk, audit, procurement, and downstream users, and serves several frameworks at once"
+      - "It guarantees the model is fair"
+      - "It removes the need for a model owner"
+    answer: 1
+    explanation: "A single honest card answers the questions governance, audit, and procurement all ask, and maps to EU AI Act technical documentation, NIST Map/Measure, and ISO 42001 — reusable evidence produced once."
+  - stem: "Why must a model card be versioned with the model?"
+    options:
+      - "For copyright reasons"
+      - "Because a card frozen while the model is retrained documents a model that no longer exists, misleading everyone who relies on it"
+      - "To increase file count"
+      - "Cards never change"
+    answer: 1
+    explanation: "A stale card is worse than none — it gives false assurance. Versioning the card with the model (ideally emitting it from the pipeline) keeps documentation and reality aligned."
+  - stem: "How does one model card serve multiple frameworks?"
+    options:
+      - "It doesn't; each framework needs a separate document"
+      - "Its sections map to EU AI Act Annex IV technical documentation, NIST Map/Measure, and ISO 42001 evidence"
+      - "Only by translating it into legal language"
+      - "Only for open-source models"
+    answer: 1
+    explanation: "The card's sections (intended use, data, performance, limitations) are exactly what Annex IV, the NIST RMF, and an ISO 42001 audit ask for — so one card is reusable evidence across all three."
+  - stem: "What is the 'spec-sheet card' anti-pattern?"
+    options:
+      - "A card that is too long"
+      - "A card listing architecture and accuracy but omitting out-of-scope uses, subgroup performance, and limitations"
+      - "A card written by the vendor"
+      - "A versioned card"
+    answer: 1
+    explanation: "A spec-sheet card documents the build but not the governance-relevant boundaries and risks. The sections that govern — out-of-scope uses, subgroup performance, limitations — are exactly the ones it omits."

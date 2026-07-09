@@ -1,0 +1,41 @@
+questions:
+  - stem: "Why is proof-of-integration a better test than a proof-of-concept or demo?"
+    options:
+      - "It is faster to run"
+      - "It shows whether the tool actually enforces controls inside your own pipeline, not whether it looks good in the vendor's sandbox"
+      - "It is cheaper for the vendor"
+      - "It avoids involving engineers"
+    answer: 1
+    explanation: "A polished demo proves nothing about enforcement in your environment. Proof-of-integration on your own pipeline tests the thing that matters — that the tool integrates and enforces where you run it."
+  - stem: "When should scorecard weights be agreed?"
+    options:
+      - "After seeing the demos"
+      - "Before seeing any demos, so criteria are not reverse-engineered to fit a favourite"
+      - "By the vendor"
+      - "Only after purchase"
+    answer: 1
+    explanation: "Agreeing weights up front prevents reverse-engineering the criteria to justify a demo favourite. The rubric should privilege enforcement and evidence over features and UI."
+  - stem: "In the weighted rubric, which dimensions rank highest?"
+    options:
+      - "TCO and UI polish"
+      - "Enforcement and evidence, above interoperability, operability, and cost"
+      - "Brand and analyst ranking"
+      - "Number of features"
+    answer: 1
+    explanation: "The scorecard weights enforcement most heavily, then evidence, then interoperability and operability, with TCO last — because a governance tool exists to enforce and evidence, not to demo well."
+  - stem: "What must be defined before committing to a tool?"
+    options:
+      - "Only the licence price"
+      - "Exit criteria and TCO, plus a named operator assigned on day one"
+      - "A marketing plan"
+      - "Nothing; commit first, plan later"
+    answer: 1
+    explanation: "Define exit criteria and total cost of ownership before buying, and assign an operator immediately — otherwise the tool risks becoming unowned shelfware with no way out."
+  - stem: "What is the 'demo-driven selection' anti-pattern?"
+    options:
+      - "Watching any demo at all"
+      - "Choosing the tool that demos best rather than the one that integrates and enforces best"
+      - "Using a scorecard"
+      - "Involving procurement"
+    answer: 1
+    explanation: "Demo-driven selection optimises for showmanship. The demo winner that doesn't integrate is the classic failure; proof-of-integration and weighted scoring guard against it."

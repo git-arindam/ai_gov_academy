@@ -1,0 +1,47 @@
+# Quiz for chapter 04-01. Authored in YAML; build.py emits quizzes/04-01.json.
+# answer = zero-based index into options.
+questions:
+  - stem: "Under the EU AI Act, what fundamentally determines whether an AI system is high-risk?"
+    options:
+      - "The size of the model and its training compute"
+      - "The context and purpose of its use (Annex I product safety, or an Annex III use case)"
+      - "Whether it uses a neural network"
+      - "Whether it was trained on personal data"
+    answer: 1
+    explanation: "The Act regulates risk of use, not technology. The same model can be minimal-risk in one deployment and high-risk in another depending on whether the use falls under Annex I or Annex III."
+
+  - stem: "Following the Digital Omnibus on AI, when do high-risk obligations for Annex III (use-based) systems apply?"
+    options:
+      - "2 August 2026, as originally legislated"
+      - "2 December 2026"
+      - "2 December 2027"
+      - "2 August 2028"
+    answer: 2
+    explanation: "The Digital Omnibus (final Council approval 29 June 2026) deferred Annex III high-risk application from 2 August 2026 to 2 December 2027. Annex I product-embedded systems moved to 2 August 2028."
+
+  - stem: "How can a deployer of an AI system become a provider under the Act?"
+    options:
+      - "By using the system in more than one EU member state"
+      - "By deploying it for more than 12 months"
+      - "By substantially modifying it, or placing it on the market under its own name or trademark"
+      - "A deployer can never become a provider"
+    answer: 2
+    explanation: "A deployer that materially modifies a high-risk system, or puts its own name/trademark on it, inherits provider obligations — which are far heavier. This is why role determination is recorded at intake."
+
+  - stem: "Which duty under India's DPDP regime most directly overlaps with the EU AI Act's data-governance and documentation obligations?"
+    options:
+      - "The consent-manager registration requirement"
+      - "The Significant Data Fiduciary duties: DPIA, annual audit, and algorithmic fairness assessment"
+      - "The 72-hour breach-notification rule"
+      - "The cross-border negative-list mechanism"
+    answer: 1
+    explanation: "SDF obligations — DPIA, annual audit, algorithmic fairness assessment, and a DPO — are satisfied by the same evidence the EU high-risk obligations demand: a documented, bias-tested, monitored, owned model."
+
+  - stem: "What is the maximum penalty for deploying a prohibited (Article 5) AI system?"
+    options:
+      - "€7.5 million or 1% of worldwide annual turnover"
+      - "€15 million or 3% of worldwide annual turnover"
+      - "€35 million or 7% of worldwide annual turnover"
+      - "€20 million or 4% of worldwide annual turnover"
+    answer: 2
+    explanation: "Prohibited-practice breaches carry the highest tier: up to €35 million or 7% of total worldwide annual turnover, whichever is higher. Most other breaches cap at €15M/3%; incorrect information to authorities at €7.5M/1%."

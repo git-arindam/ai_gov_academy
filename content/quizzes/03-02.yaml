@@ -1,0 +1,41 @@
+questions:
+  - stem: "The master RACI insists on which rule for every activity?"
+    options:
+      - "At least two accountable parties for redundancy"
+      - "Exactly one accountable party"
+      - "No accountable party, only responsible ones"
+      - "The sponsor is always accountable"
+    answer: 1
+    explanation: "Each activity must have exactly one accountable party. Zero accountable parties creates orphans; multiple accountable parties diffuses ownership until no one truly owns the outcome."
+  - stem: "What is the AI governance office accountable for, and what should it NOT own?"
+    options:
+      - "It owns every model; it is not accountable for standards"
+      - "It is accountable for standards and the gate; it should not own individual systems"
+      - "It owns nothing"
+      - "It owns validation and audit"
+    answer: 1
+    explanation: "The office owns standards, the intake gate, and portfolio oversight (second line). It should not own individual systems — those belong to first-line model/product owners — or it compromises its oversight role."
+  - stem: "What is the 'orphaned model' anti-pattern?"
+    options:
+      - "A model with too many owners"
+      - "A production model with no accountable owner recorded, so no one runs its controls or watches its drift"
+      - "A model that has been retired"
+      - "A model still in development"
+    answer: 1
+    explanation: "An orphaned model runs in production without a named accountable owner. The control is recording an accountable owner at intake, so every live system has someone answerable for its risk and monitoring."
+  - stem: "Why does the chapter stress mapping internal roles onto regulatory roles?"
+    options:
+      - "To increase headcount"
+      - "So that regulatory duties (e.g., the EU provider role, the DPO's DPIA sign-off) have a clear internal home rather than falling in the gap"
+      - "Because regulators require identical titles"
+      - "To simplify payroll"
+    answer: 1
+    explanation: "A regulatory role with no internal home is a common failure. Mapping (e.g.) the EU AI Act provider obligations or the DPDP DPO duties onto a named internal owner ensures the duty is actually discharged."
+  - stem: "Who holds accountability for the Data Protection Impact Assessment in the master RACI?"
+    options:
+      - "The model owner"
+      - "Internal audit"
+      - "The Data Protection Officer"
+      - "The business sponsor"
+    answer: 2
+    explanation: "The DPO is accountable for data-governance and DPIA sign-off — the regulatory role answering for DPDP/GDPR duties — while the model owner remains responsible for producing the underlying evidence."

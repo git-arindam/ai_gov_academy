@@ -1,0 +1,41 @@
+questions:
+  - stem: "The reference architecture insists that governance controls are ENFORCED where?"
+    options:
+      - "In policy documents and committee meetings"
+      - "In the platform and pipeline — e.g., a policy engine that blocks non-conformant promotion"
+      - "In quarterly board reviews"
+      - "In the model weights"
+    answer: 1
+    explanation: "Controls are enforced by tooling: the registry as a mandatory front door, a policy engine that gates promotion, runtime guardrails. Policies and meetings do not stop an unsafe deployment; the platform does."
+  - stem: "What makes the use-case registry effective at reducing shadow AI?"
+    options:
+      - "It sends email reminders"
+      - "It is the mandatory front door, tied to infrastructure access, so systems cannot reach production without registering"
+      - "It is optional but well-designed"
+      - "It scans social media"
+    answer: 1
+    explanation: "Tying the registry to infrastructure access makes registration unavoidable — a system cannot obtain the resources to run without passing through the front door, which is what actually shrinks shadow AI."
+  - stem: "How does the architecture satisfy the EU AI Act, NIST RMF, ISO 42001, and DPDP without four separate efforts?"
+    options:
+      - "By ignoring three of them"
+      - "By capturing evidence once into a shared evidence model, then generating per-framework reports over it"
+      - "By certifying only ISO 42001"
+      - "By outsourcing compliance"
+    answer: 1
+    explanation: "A shared evidence model captures pipeline evidence once; per-framework reports are generated over it. The anti-pattern is per-framework rebuilds that silo the same evidence."
+  - stem: "What is 'PowerPoint governance'?"
+    options:
+      - "Using slides to train staff"
+      - "Governance that exists only as documents and diagrams, with no enforcement in the platform"
+      - "Presenting to the board"
+      - "A design tool for architecture"
+    answer: 1
+    explanation: "PowerPoint governance is the anti-pattern of governance that lives in decks and policies but is never enforced by tooling — so non-conformant systems still ship."
+  - stem: "Where in the architecture is the EU AI Act's conformity evidence primarily produced?"
+    options:
+      - "In the legal team's inbox"
+      - "As a by-product of the pipeline — model registry/validation, runtime gates, and observability emitting to an evidence store"
+      - "Only at the annual audit"
+      - "In the vendor's documentation"
+    answer: 1
+    explanation: "Evidence is captured automatically as the pipeline runs — validation records, gate decisions, monitoring and change events flow to an audit log and evidence store, avoiding an audit-time scramble."

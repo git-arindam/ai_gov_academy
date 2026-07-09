@@ -1,0 +1,41 @@
+questions:
+  - stem: "What are the four functions of the NIST AI Risk Management Framework?"
+    options:
+      - "Plan, Do, Check, Act"
+      - "Govern, Map, Measure, Manage"
+      - "Identify, Protect, Detect, Respond"
+      - "Classify, Assess, Mitigate, Report"
+    answer: 1
+    explanation: "The AI RMF is organised around Govern, Map, Measure, and Manage. Govern is the culture/accountability precondition; Map establishes context and risk; Measure evaluates; Manage treats and monitors."
+  - stem: "How does the chapter position the NIST RMF relative to the EU AI Act?"
+    options:
+      - "As a competing regime you must choose between"
+      - "As the operational 'how' beneath the Act's binding 'what' — an umbrella you hang obligations under"
+      - "As a replacement for the Act in the EU"
+      - "As applicable only in the United States"
+    answer: 1
+    explanation: "The Act says what is required; the voluntary RMF provides a method for how to achieve it. Used as the umbrella with binding obligations hung underneath, it avoids running two parallel programmes."
+  - stem: "Why is 'Govern' treated as a precondition rather than a documentation afterthought?"
+    options:
+      - "Because it is the easiest function"
+      - "Because without culture, roles, and accountability in place, the Map/Measure/Manage activities have no owner and do not stick"
+      - "Because regulators only inspect Govern"
+      - "Because it replaces the other three"
+    answer: 1
+    explanation: "Govern establishes accountability and the risk culture that the other functions operate within. Skipping it leaves mapping, measurement, and management without ownership."
+  - stem: "What is the 'accuracy theatre' anti-pattern?"
+    options:
+      - "Reporting accuracy to the board"
+      - "Measuring only accuracy while ignoring the other trustworthiness characteristics such as fairness, robustness, and transparency"
+      - "Using too many metrics"
+      - "Refusing to measure anything"
+    answer: 1
+    explanation: "Trustworthiness is more than accuracy. Measuring only headline accuracy leaves non-accuracy risks unmeasured; the control is a per-system measurement plan covering the relevant characteristics."
+  - stem: "For a generative-AI deployment, what does the chapter say to start from?"
+    options:
+      - "The ISO 27001 controls"
+      - "The NIST Generative AI Profile's risk list, applied at the Map stage"
+      - "The EU CE-marking process"
+      - "A vendor's model card only"
+    answer: 1
+    explanation: "The NIST Generative AI Profile enumerates GenAI-specific risks; applying it at Map surfaces those risks early rather than discovering them late."

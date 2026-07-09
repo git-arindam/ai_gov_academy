@@ -1,0 +1,41 @@
+questions:
+  - stem: "Which three axes does the taxonomy chapter use to classify AI systems for governance?"
+    options:
+      - "Programming language, cloud provider, and cost"
+      - "Generality, autonomy, and use context"
+      - "Accuracy, latency, and throughput"
+      - "Vendor, licence, and region"
+    answer: 1
+    explanation: "The governance-relevant axes are generality (narrow vs foundation/GPAI), autonomy (assistive vs agentic), and use context (minimal vs high-risk). These predict obligations; algorithm family rarely does."
+  - stem: "Why is algorithm family (e.g., 'it's a neural network') a poor basis for governance classification?"
+    options:
+      - "Because it is too hard to determine"
+      - "Because obligations follow consequence — generality, autonomy, and use context — not technique"
+      - "Because all algorithms carry identical risk"
+      - "Because regulators forbid naming algorithms"
+    answer: 1
+    explanation: "The same technique can be minimal-risk in one deployment and high-risk in another. What changes obligations is what the system can do and where it is used, not how it was built."
+  - stem: "Tracking a system's dependence on a GPAI/foundation model matters mainly because it determines what?"
+    options:
+      - "The training budget"
+      - "Whether you are a downstream deployer or a provider of the system built on top"
+      - "The user interface design"
+      - "The choice of cloud region"
+    answer: 1
+    explanation: "The generality axis flags GPAI dependence, which — combined with contract review — determines whether you are merely deploying a model or have become the provider of the high-risk system built on it."
+  - stem: "The autonomy axis connects most directly to which downstream risk?"
+    options:
+      - "Prompt injection"
+      - "Excessive agency"
+      - "Data minimisation"
+      - "CE marking"
+    answer: 1
+    explanation: "Higher autonomy drives excessive-agency risk and shapes the human-oversight design required, which is why the autonomy axis is flagged at intake."
+  - stem: "What is the 'technique-sorted inventory' anti-pattern?"
+    options:
+      - "An inventory organised by risk tier"
+      - "An inventory organised by algorithm family rather than by consequence, obscuring which systems actually carry obligations"
+      - "An inventory kept in a spreadsheet"
+      - "An inventory that lists owners"
+    answer: 1
+    explanation: "Sorting the portfolio by technique hides the governance signal. Two 'neural network' systems can sit in completely different risk tiers; sorting by generality/autonomy/context surfaces what matters."

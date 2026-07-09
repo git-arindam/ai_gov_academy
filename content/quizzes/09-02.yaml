@@ -1,0 +1,41 @@
+questions:
+  - stem: "What distinguishes a consulting Point of View (POV) from a capability deck?"
+    options:
+      - "The POV is longer"
+      - "A POV leads with an opinionated, defensible thesis about the client's world; a capability deck lists what the firm can do"
+      - "They are the same thing"
+      - "A capability deck contains more data"
+    answer: 1
+    explanation: "A POV takes a position — a thesis the client's leadership can act on — which opens doors a features-and-credentials capability deck cannot, because it speaks to the client's problem, not the firm's services."
+  - stem: "The chapter says a POV should lead with a thesis that meets what test?"
+    options:
+      - "It fills at least one slide"
+      - "It can be stated in a single sentence — if it cannot, you do not yet have a POV"
+      - "It cites ten sources"
+      - "It avoids any opinion"
+    answer: 1
+    explanation: "Lead with a one-sentence thesis. If you cannot compress it to a sentence, the POV has no centre — everything else is scaffolding around that claim."
+  - stem: "A POV is fundamentally {OPN} (opinion). Where does its authority come from?"
+    options:
+      - "The seniority of its author"
+      - "Grounding the opinion in {REG}/{STD} foundations and citing them"
+      - "Avoiding any factual claims"
+      - "The length of the document"
+    answer: 1
+    explanation: "The POV is opinion, but its credibility comes from resting on regulatory and standards foundations. Cite the {REG}/{STD} basis so the thesis is defensible, not just assertive."
+  - stem: "What is the recommended 'offer' — the first step a POV asks the client to take?"
+    options:
+      - "A multi-year transformation contract"
+      - "Something small and easy to say yes to, usually a current-state assessment"
+      - "An immediate tooling purchase"
+      - "A board restructure"
+    answer: 1
+    explanation: "Make the first step small. A current-state assessment is an easy yes that starts the relationship, rather than asking for a large commitment up front."
+  - stem: "What is the 'fear-only POV' anti-pattern?"
+    options:
+      - "A POV that is too optimistic"
+      - "One built entirely on penalties and threat, with no constructive thesis or path forward"
+      - "A POV with too many citations"
+      - "A POV that names competitors"
+    answer: 1
+    explanation: "Fear-only POVs lead with fines and doom but offer no thesis or actionable path. Alongside brochure-ware, thesis-free briefings, and stale POVs, they fail to move a buyer to act constructively."

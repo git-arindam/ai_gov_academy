@@ -1,0 +1,41 @@
+questions:
+  - stem: "Why is discovery described as the hardest part of a current-state assessment?"
+    options:
+      - "Because interviews are time-consuming"
+      - "Because much of the real AI estate is shadow AI that no single source reveals, requiring triangulation"
+      - "Because maturity models are complex"
+      - "Because roadmaps are expensive"
+    answer: 1
+    explanation: "The true estate includes shadow AI invisible to any one source. Discovery must triangulate interviews, spend/cloud analysis, and a survey to surface what self-report alone misses."
+  - stem: "What is the recommended deliverable of a current-state assessment?"
+    options:
+      - "A maturity score"
+      - "A prioritised, costed roadmap tied to risk and regulatory deadlines, with an accountable sponsor"
+      - "A vendor shortlist"
+      - "A policy document"
+    answer: 1
+    explanation: "The output that mobilises action is a costed roadmap sequenced by risk and deadlines — not a maturity score, which tends to become shelf-ware."
+  - stem: "What is the 'survey-and-shelf' anti-pattern?"
+    options:
+      - "Storing surveys in a shared drive"
+      - "Running an assessment that produces a report no one actions"
+      - "Surveying too many people"
+      - "Skipping the survey"
+    answer: 1
+    explanation: "Survey-and-shelf is an assessment that is completed and then ignored. The control is a roadmap with an owner, cost, and sequence so findings translate into funded work."
+  - stem: "How should risk tiering interact with the inventory during discovery?"
+    options:
+      - "Tier only after the inventory is fully complete"
+      - "Tier as you inventory, so effort follows risk from day one"
+      - "Do not tier during assessment"
+      - "Tier only high-risk systems"
+    answer: 1
+    explanation: "Tiering while inventorying lets prioritisation begin immediately — remediation effort follows risk from the start rather than waiting for a complete catalogue."
+  - stem: "Which discovery source is most important for surfacing shadow AI specifically?"
+    options:
+      - "The org chart"
+      - "Spend/cloud analysis and procurement review"
+      - "The company newsletter"
+      - "The model card repository"
+    answer: 1
+    explanation: "Shadow AI shows up in spending and cloud usage even when it is absent from official inventories, so spend/cloud analysis plus procurement review are key to catching it."

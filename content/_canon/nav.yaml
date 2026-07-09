@@ -1,0 +1,131 @@
+# =====================================================================
+# nav.yaml — CANONICAL navigation tree (single source of truth)
+# The build generates the sidebar, breadcrumbs, prev/next, and the home
+# page ToC from this file. Never hand-edit navigation in HTML.
+# `status`: published | drafting | planned
+# A chapter appears in the built site only when status == published AND
+# its markdown file exists in content/chapters/.
+# =====================================================================
+site:
+  title: "Enterprise AI Governance Academy"
+  tagline: "The consulting-grade handbook for governing AI in the enterprise"
+  edition: "0.1 — Foundation"
+
+parts:
+  - id: 1
+    roman: "I"
+    title: "AI Foundations"
+    chapters:
+      - { num: "1.1", slug: "01-01-ai-systems-lifecycle", title: "The Enterprise AI System Lifecycle", status: published }
+      - { num: "1.2", slug: "01-02-taxonomy-of-ai", title: "A Working Taxonomy of AI for Governance", status: published }
+
+  - id: 2
+    roman: "II"
+    title: "Responsible AI"
+    chapters:
+      - { num: "2.1", slug: "02-01-responsible-ai-principles", title: "Responsible AI Principles and Their Operational Meaning", status: published }
+
+  - id: 3
+    roman: "III"
+    title: "Enterprise AI Governance"
+    chapters:
+      - { num: "3.1", slug: "03-01-operating-models", title: "AI Governance Operating Models", status: published }
+      - { num: "3.2", slug: "03-02-roles-raci", title: "Roles, Accountability and the AI Governance RACI", status: published }
+
+  - id: 4
+    roman: "IV"
+    title: "Global Governance Frameworks"
+    chapters:
+      - { num: "4.1", slug: "04-01-eu-ai-act-risk-classification", title: "The EU AI Act Risk-Classification Framework", status: published }
+      - { num: "4.2", slug: "04-02-nist-ai-rmf", title: "The NIST AI Risk Management Framework", status: published }
+      - { num: "4.3", slug: "04-03-india-dpdp-ai", title: "India's DPDP Act and the AI Governance Overlay", status: published }
+      - { num: "4.4", slug: "04-04-iso-42001", title: "ISO/IEC 42001: The AI Management System", status: published }
+
+  - id: 5
+    roman: "V"
+    title: "LLM Governance"
+    chapters:
+      - { num: "5.1", slug: "05-01-llm-risk-surface", title: "The LLM Risk Surface", status: published }
+      - { num: "5.2", slug: "05-02-rag-governance", title: "Governing Retrieval-Augmented Generation", status: published }
+
+  - id: 6
+    roman: "VI"
+    title: "Agent Governance"
+    chapters:
+      - { num: "6.1", slug: "06-01-agentic-autonomy-gating", title: "Autonomy Gating for Agentic Systems", status: published }
+      - { num: "6.2", slug: "06-02-multi-agent-governance", title: "Governing Multi-Agent Systems", status: published }
+
+  - id: 7
+    roman: "VII"
+    title: "AI Security"
+    chapters:
+      - { num: "7.1", slug: "07-01-owasp-llm-top10", title: "OWASP Top 10 for LLM Applications", status: published }
+      - { num: "7.2", slug: "07-02-ai-red-teaming", title: "AI Red-Teaming and Adversarial Testing", status: published }
+
+  - id: 8
+    roman: "VIII"
+    title: "Enterprise Architecture"
+    chapters:
+      - { num: "8.1", slug: "08-01-governance-reference-architecture", title: "An AI Governance Reference Architecture", status: published }
+      - { num: "8.2", slug: "08-02-governance-in-mlops", title: "Embedding Governance into MLOps", status: published }
+
+  - id: 9
+    roman: "IX"
+    title: "Consulting Toolkit"
+    chapters:
+      - { num: "9.1", slug: "09-01-current-state-assessment", title: "Running an AI Governance Current-State Assessment", status: published }
+      - { num: "9.2", slug: "09-02-ai-governance-pov", title: "The AI Governance Point of View", status: published }
+
+  - id: 10
+    roman: "X"
+    title: "Technology Landscape"
+    chapters:
+      - { num: "10.1", slug: "10-01-tooling-landscape", title: "The AI Governance Tooling Landscape", status: published }
+      - { num: "10.2", slug: "10-02-tooling-evaluation", title: "Evaluating and Selecting Governance Tooling", status: published }
+
+  - id: 11
+    roman: "XI"
+    title: "Industry Playbooks"
+    chapters:
+      - { num: "11.1", slug: "11-01-banking-capital-markets", title: "Playbook: Banking and Capital Markets", status: published }
+      - { num: "11.2", slug: "11-02-insurance", title: "Playbook: Insurance", status: published }
+      - { num: "11.3", slug: "11-03-healthcare-life-sciences", title: "Playbook: Healthcare and Life Sciences", status: published }
+
+  - id: 12
+    roman: "XII"
+    title: "Templates"
+    chapters:
+      - { num: "12.1", slug: "12-01-use-case-intake-template", title: "Template: AI Use-Case Intake and Risk Triage", status: published }
+      - { num: "12.2", slug: "12-02-fria-template", title: "Template: Fundamental Rights Impact Assessment (FRIA)", status: published }
+      - { num: "12.3", slug: "12-03-model-card-template", title: "Template: The AI Model Card", status: published }
+
+  - id: 13
+    roman: "XIII"
+    title: "Case Studies"
+    chapters:
+      - { num: "13.1", slug: "13-01-credit-scoring-case", title: "Case Study: Governing an AI Credit-Scoring Model", status: published }
+      - { num: "13.2", slug: "13-02-agentic-operations-case", title: "Case Study: Governing an Agentic Customer-Operations System", status: published }
+
+  - id: 14
+    roman: "XIV"
+    title: "Quizzes"
+    chapters: []
+
+  - id: 15
+    roman: "XV"
+    title: "Glossary"
+    chapters: []
+
+learning_paths:
+  - id: "consultant"
+    title: "The Big 4 Engagement Path"
+    for: "Advisory consultants scoping and delivering AI governance work"
+    steps: ["04-01-eu-ai-act-risk-classification", "03-01-operating-models", "09-01-current-state-assessment", "09-02-ai-governance-pov", "12-01-use-case-intake-template"]
+  - id: "cdo"
+    title: "The CDO / CAIO Path"
+    for: "Executives standing up an enterprise AI governance function"
+    steps: ["03-01-operating-models", "03-02-roles-raci", "04-01-eu-ai-act-risk-classification", "08-01-governance-reference-architecture"]
+  - id: "architect"
+    title: "The Security & Architecture Path"
+    for: "Architects embedding controls into the AI delivery pipeline"
+    steps: ["08-01-governance-reference-architecture", "07-01-owasp-llm-top10", "06-01-agentic-autonomy-gating"]

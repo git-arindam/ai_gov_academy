@@ -1,0 +1,152 @@
+# references.yaml - CANONICAL citation registry (dedup by id)
+references:
+- id: eu-ai-act-2024
+  tier: primary
+  title: Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (AI Act)
+  publisher: European Union - Official Journal
+  year: 2024
+  url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- id: ec-ai-act-overview
+  tier: primary
+  title: Regulatory framework on AI - Shaping Europe's digital future
+  publisher: European Commission
+  year: 2026
+  url: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+- id: ai-act-timeline
+  tier: primary
+  title: Timeline for the Implementation of the EU AI Act - AI Act Service Desk
+  publisher: European Commission
+  year: 2026
+  url: https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act
+- id: digital-omnibus-ai-2025
+  tier: primary
+  title: Digital Omnibus on AI - proposal amending the AI Act
+  publisher: European Commission
+  year: 2025
+  url: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+- id: dpdp-act-2023
+  tier: primary
+  title: The Digital Personal Data Protection Act, 2023
+  publisher: Ministry of Electronics and Information Technology, Government of India
+  year: 2023
+  url: https://www.meity.gov.in/data-protection-framework
+- id: dpdp-rules-2025
+  tier: primary
+  title: Digital Personal Data Protection Rules, 2025 (notified 13 November 2025)
+  publisher: Ministry of Electronics and Information Technology, Government of India
+  year: 2025
+  url: https://www.meity.gov.in/data-protection-framework
+- id: nist-ai-rmf-2023
+  tier: primary
+  title: AI Risk Management Framework (AI RMF 1.0), NIST AI 100-1
+  publisher: US National Institute of Standards and Technology
+  year: 2023
+  url: https://doi.org/10.6028/NIST.AI.100-1
+- id: nist-genai-profile-2024
+  tier: primary
+  title: AI RMF Generative AI Profile (NIST AI 600-1)
+  publisher: US National Institute of Standards and Technology
+  year: 2024
+  url: https://doi.org/10.6028/NIST.AI.600-1
+- id: iso-42001-2023
+  tier: primary
+  title: ISO/IEC 42001:2023 - Artificial intelligence management system
+  publisher: International Organization for Standardization
+  year: 2023
+  url: https://www.iso.org/standard/81230.html
+- id: iso-42005-2025
+  tier: primary
+  title: ISO/IEC 42005:2025 - AI system impact assessment
+  publisher: International Organization for Standardization
+  year: 2025
+  url: https://www.iso.org/standard/44545.html
+- id: iso-23894-2023
+  tier: primary
+  title: ISO/IEC 23894:2023 - AI guidance on risk management
+  publisher: International Organization for Standardization
+  year: 2023
+  url: https://www.iso.org/standard/77304.html
+- id: iso-27001-2022
+  tier: primary
+  title: ISO/IEC 27001:2022 - Information security management systems
+  publisher: International Organization for Standardization
+  year: 2022
+  url: https://www.iso.org/standard/27001
+- id: owasp-llm-top10-2025
+  tier: primary
+  title: OWASP Top 10 for LLM Applications (2025)
+  publisher: OWASP GenAI Security Project
+  year: 2025
+  url: https://genai.owasp.org/llm-top-10/
+- id: owasp-agentic-2026
+  tier: primary
+  title: OWASP GenAI Security Project - agentic AI security resources
+  publisher: OWASP GenAI Security Project
+  year: 2026
+  url: https://genai.owasp.org/
+- id: mitre-atlas
+  tier: primary
+  title: MITRE ATLAS - Adversarial Threat Landscape for AI Systems
+  publisher: MITRE
+  year: 2024
+  url: https://atlas.mitre.org/
+- id: sr-11-7
+  tier: primary
+  title: 'SR 11-7: Guidance on Model Risk Management'
+  publisher: US Federal Reserve / OCC
+  year: 2011
+  url: https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm
+- id: eiopa-ai-opinion-2025
+  tier: primary
+  title: Opinion on artificial intelligence governance and risk management (insurance)
+  publisher: EIOPA
+  year: 2025
+  url: https://www.eiopa.europa.eu/eiopa-publishes-opinion-ai-governance-and-risk-management-2025-08-06_en
+- id: who-ai-health-lmm-2024
+  tier: primary
+  title: 'Ethics and governance of AI for health: guidance on large multi-modal models'
+  publisher: World Health Organization
+  year: 2024
+  url: https://www.who.int/publications/i/item/9789240084759
+- id: fda-ai-device-2025
+  tier: primary
+  title: 'Draft guidance: AI-enabled device software functions'
+  publisher: US Food and Drug Administration
+  year: 2025
+  url: https://www.fda.gov/regulatory-information/search-fda-guidance-documents
+- id: mdcg-2025-6
+  tier: primary
+  title: 'MDCG 2025-6: interplay between the Medical Device Regulation and the AI Act'
+  publisher: EU Medical Device Coordination Group
+  year: 2025
+  url: https://health.ec.europa.eu/medical-devices-sector_en
+- id: oecd-ai-principles
+  tier: primary
+  title: OECD Recommendation of the Council on Artificial Intelligence
+  publisher: OECD
+  year: 2019
+  url: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449
+- id: niti-responsible-ai-2021
+  tier: primary
+  title: Responsible AI - Approach Document for India
+  publisher: NITI Aayog
+  year: 2021
+  url: https://www.niti.gov.in/sites/default/files/2021-02/Responsible-AI-22022021.pdf
+- id: rbi-free-ai-2025
+  tier: secondary
+  title: Framework for Responsible and Ethical Enablement of AI (FREE-AI) - committee report
+  publisher: Reserve Bank of India
+  year: 2025
+  url: https://www.rbi.org.in/
+- id: icmr-ai-health-2023
+  tier: secondary
+  title: Ethical Guidelines for Application of AI in Biomedical Research and Healthcare
+  publisher: Indian Council of Medical Research
+  year: 2023
+  url: https://www.icmr.gov.in/
+- id: model-cards-2019
+  tier: secondary
+  title: Model Cards for Model Reporting
+  publisher: Mitchell et al., FAT* '19
+  year: 2019
+  url: https://arxiv.org/abs/1810.03993

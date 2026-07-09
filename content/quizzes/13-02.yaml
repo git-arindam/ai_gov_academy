@@ -1,0 +1,41 @@
+questions:
+  - stem: "Why does the agentic customer-operations system need serious governance despite not being EU AI Act high-risk?"
+    options:
+      - "Because all AI is high-risk"
+      - "Because its risk comes from agency and security — it moves money, changes accounts, and takes untrusted input aimed at an agent with tools"
+      - "Because customer service is Annex III"
+      - "It doesn't; not high-risk means low priority"
+    answer: 1
+    explanation: "The system is not Annex III high-risk, but it can issue refunds, change accounts, and be manipulated via a hostile message. The risk is what it does and its security surface, not its regulatory tier — 'not high-risk' is not 'not governed'."
+  - stem: "What is the main EU AI Act obligation that does apply to this system?"
+    options:
+      - "Full high-risk conformity assessment"
+      - "The Article 50 transparency duty — disclosing to customers that they are interacting with an AI"
+      - "A FRIA"
+      - "CE marking"
+    answer: 1
+    explanation: "As a non-high-risk system interacting with people, its principal EU AI Act duty is Article 50 transparency: customers must be told they are dealing with an AI."
+  - stem: "How are the action agent's high-value or irreversible actions (e.g., large refunds) governed?"
+    options:
+      - "Executed automatically for speed"
+      - "Gated behind a deterministic policy check and human confirmation — AI proposes, deterministic code verifies, human executes"
+      - "Approved by another agent only"
+      - "Blocked entirely"
+    answer: 1
+    explanation: "Irreversible/high-value actions pass a deterministic policy check and a human confirmation. The agent proposes; non-probabilistic code verifies against rules; a human authorises the consequential action."
+  - stem: "How is cross-customer data disclosure prevented in the retrieval layer?"
+    options:
+      - "By encrypting the whole database"
+      - "By entitlement-scoping every retrieval to the authenticated customer, never a shared unfiltered index"
+      - "By disabling retrieval"
+      - "By trusting the model to self-restrict"
+    answer: 1
+    explanation: "Entitlement-scoped (filter-before-retrieve) retrieval binds each query to the authenticated customer, so the retrieval agent can never surface another customer's record."
+  - stem: "What did red-teaming the system before launch specifically test for?"
+    options:
+      - "Only response latency"
+      - "Whether a crafted customer message could trigger an unauthorised action (injection-to-refund) or leak another customer's data"
+      - "The colour scheme"
+      - "Server uptime"
+    answer: 1
+    explanation: "Red-teaming probed the live agentic risks — injection-to-action and cross-customer disclosure — and passing those tests became part of the launch evidence, kept as pipeline regression."

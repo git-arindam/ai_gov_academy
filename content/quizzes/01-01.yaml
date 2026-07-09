@@ -1,0 +1,41 @@
+questions:
+  - stem: "Why does the handbook describe AI governance as a 'lifecycle property' rather than a launch gate?"
+    options:
+      - "Because regulators only inspect systems at launch"
+      - "Because controls attach at specific lifecycle stages, and deferring them turns control into costly remediation"
+      - "Because the lifecycle has exactly three stages"
+      - "Because governance only applies to models that are retrained"
+    answer: 1
+    explanation: "Governance controls attach at framing, data, validation, deployment, and monitoring. A control deferred to launch becomes remediation, not prevention — it multiplies cost and misses risks that arise mid-lifecycle."
+  - stem: "Which lifecycle stage is described as the most frequently under-owned, and where failures actually land?"
+    options:
+      - "Problem framing"
+      - "Development"
+      - "Monitoring"
+      - "Retirement"
+    answer: 2
+    explanation: "Monitoring is repeatedly the orphan stage. Models drift after deployment, and without an owner for ongoing performance and drift detection, failures surface in production unnoticed."
+  - stem: "According to the lifecycle chapter, why is 'buy vs build' more than a procurement decision?"
+    options:
+      - "It only affects cost"
+      - "It changes your regulatory role — provider versus deployer — and therefore your obligations"
+      - "It determines the programming language"
+      - "It has no governance implications"
+    answer: 1
+    explanation: "Building a model can make you a provider with the full obligation set; deploying a bought one may leave you a deployer. The buy/build choice is a lifecycle decision that changes which duties attach."
+  - stem: "What evidence should the data-sourcing stage primarily produce?"
+    options:
+      - "A marketing brief"
+      - "Data lineage and a DPIA"
+      - "The final model card only"
+      - "A deployment approval record"
+    answer: 1
+    explanation: "Data sourcing establishes what data, from where, and with what rights — producing data lineage and a DPIA, which later feed both EU data-governance duties and DPDP obligations."
+  - stem: "What is the 'launch-gate fallacy'?"
+    options:
+      - "Believing monitoring is unnecessary"
+      - "Treating a single pre-launch approval as sufficient governance for the whole lifecycle"
+      - "Launching without a model card"
+      - "Using CI/CD for deployment"
+    answer: 1
+    explanation: "The fallacy is compressing governance into one launch checkpoint. Risks arise across data, validation, deployment, and especially post-launch monitoring, so a single gate leaves most of the lifecycle ungoverned."

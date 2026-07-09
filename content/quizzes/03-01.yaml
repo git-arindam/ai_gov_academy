@@ -1,0 +1,41 @@
+questions:
+  - stem: "Which AI governance operating model does the chapter recommend as the default for a large regulated enterprise?"
+    options:
+      - "Fully centralised"
+      - "Fully federated"
+      - "Hub-and-spoke"
+      - "No central function"
+    answer: 2
+    explanation: "Hub-and-spoke balances central standard-setting with embedded delivery partners, giving medium-high control and scalability — the right trade-off for a large, regulated, multi-business-unit enterprise. Tune toward centralised only under very high exposure."
+  - stem: "Two factors are named as the primary basis for selecting an operating model. What are they?"
+    options:
+      - "Headcount and budget"
+      - "Regulatory exposure and AI maturity"
+      - "Cloud vendor and data volume"
+      - "Industry fashion and peer benchmarks"
+    answer: 1
+    explanation: "The model follows from regulatory exposure and AI maturity (with organisational structure as context) — not from fashion. High exposure pulls toward central control; high maturity supports more federation."
+  - stem: "In the three-lines-of-defence mapping, which line does the AI governance office occupy?"
+    options:
+      - "First line"
+      - "Second line"
+      - "Third line"
+      - "It sits outside the model entirely"
+    answer: 1
+    explanation: "Model owners are the first line (own the risk and run controls), the AI governance office plus risk/compliance are the second line (set standards, run the gate, oversee), and internal audit is the independent third line."
+  - stem: "What is the 'responsibility without authority' anti-pattern?"
+    options:
+      - "A governance body with too much budget"
+      - "A governance function expected to manage risk but given no real decision right or escalation path"
+      - "Auditors making product decisions"
+      - "Model owners setting their own standards"
+    answer: 1
+    explanation: "The 'advisory board that could not say no' — a function held responsible for AI risk but lacking a formal gate and escalation to a named executive. It documents risk rather than reducing it."
+  - stem: "What distinguishes a governance 'gate' from a governance 'review'?"
+    options:
+      - "A gate is optional; a review is mandatory"
+      - "A gate can stop or condition deployment; a review only offers commentary"
+      - "They are the same thing"
+      - "A review requires board sign-off"
+    answer: 1
+    explanation: "A gate holds a real decision right — it can block or condition a deployment. A review produces opinions without the authority to stop anything, which is why gates, not reviews, actually control risk."

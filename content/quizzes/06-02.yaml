@@ -1,0 +1,41 @@
+questions:
+  - stem: "What is the 'sum-of-safe-parts' fallacy in multi-agent systems?"
+    options:
+      - "Believing more agents are always safer"
+      - "Assuming that because each agent is individually safe, the composed system is safe — ignoring emergent, system-level risk"
+      - "Using identical agents"
+      - "Testing agents in isolation only for speed"
+    answer: 1
+    explanation: "Composition creates risks no single agent exhibits — runaway loops, error propagation, emergent behaviour. Individually safe agents do not guarantee a safe system."
+  - stem: "What does 'bounded orchestration' cap, and which OWASP risk is it the multi-agent form of?"
+    options:
+      - "Model size; prompt injection"
+      - "Recursion depth, fan-out breadth, iteration count, wall-clock time, and cumulative spend; unbounded consumption"
+      - "Token temperature; misinformation"
+      - "Only the number of agents; supply chain"
+    answer: 1
+    explanation: "Bounding depth, breadth, iterations, time, and spend prevents the multi-agent version of OWASP's Unbounded Consumption — the loop that spends the budget or never terminates."
+  - stem: "How should one agent treat another agent's output?"
+    options:
+      - "As trusted commands to obey"
+      - "As untrusted input to validate — so a compromised agent cannot command its peers"
+      - "As the ground truth"
+      - "As the system prompt"
+    answer: 1
+    explanation: "Inter-agent trust boundaries mean validating peer output, not obeying it. Otherwise poison passed down the chain lets one compromised agent drive the others."
+  - stem: "What is the purpose of a circuit breaker in a multi-agent system?"
+    options:
+      - "To speed up orchestration"
+      - "To detect anomalous loops, runaway cost, or repeated failures and halt the system, escalating to a human"
+      - "To add more agents automatically"
+      - "To bypass human oversight"
+    answer: 1
+    explanation: "Circuit breakers stop the system when it detects pathological behaviour and escalate to a human — the containment layer above single-agent autonomy gating, alongside a system-level kill switch."
+  - stem: "What is the 'ownerless swarm' anti-pattern?"
+    options:
+      - "A system with too few agents"
+      - "A multi-agent system with no single accountable human owner for the whole system's behaviour"
+      - "A swarm running on one server"
+      - "Agents that share a model"
+    answer: 1
+    explanation: "When no single human owns the composed system, no one is accountable for its emergent behaviour. Every multi-agent system needs one accountable owner and end-to-end trace/attribution."

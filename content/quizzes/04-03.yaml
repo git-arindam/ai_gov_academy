@@ -1,0 +1,41 @@
+questions:
+  - stem: "India's DPDP framework rolls out in three phases. When does full substantive compliance become enforceable?"
+    options:
+      - "13 November 2025"
+      - "13 November 2026"
+      - "13 May 2027"
+      - "2 December 2027"
+    answer: 2
+    explanation: "Phase 1 (13 Nov 2025) established the Data Protection Board; Phase 2 (13 Nov 2026) brings consent managers; Phase 3 — full substantive compliance and enforcement — begins 13 May 2027."
+  - stem: "How does a data-protection law with no AI-specific taxonomy nonetheless govern enterprise AI?"
+    options:
+      - "It does not touch AI at all"
+      - "Through personal-data duties — especially the Significant Data Fiduciary's DPIA and algorithmic fairness assessment for automated decisions"
+      - "By adopting the EU AI Act's tiers directly"
+      - "Only through sector regulators"
+    answer: 1
+    explanation: "DPDP governs AI via the personal data it processes. For a Significant Data Fiduciary, the DPIA plus the algorithmic fairness assessment function as AI-governance obligations even without an AI risk taxonomy."
+  - stem: "Which SDF duty most directly operates as an AI governance obligation?"
+    options:
+      - "Appointing an auditor"
+      - "The algorithmic fairness assessment"
+      - "Publishing an annual report"
+      - "Registering with SEBI"
+    answer: 1
+    explanation: "The algorithmic fairness assessment (alongside DPIA, DPO, and annual audit) is the SDF duty that squarely addresses automated decision-making — the AI hook in the DPDP regime."
+  - stem: "What is the 'GDPR copy-paste' anti-pattern?"
+    options:
+      - "Translating the GDPR into Hindi"
+      - "Assuming GDPR compliance equals DPDP compliance, missing consent-first basis, uniform 18-year child threshold, and all-breach notification"
+      - "Using GDPR templates for internal training"
+      - "Citing the GDPR in a DPIA"
+    answer: 1
+    explanation: "DPDP diverges from GDPR: consent-first with no legitimate-interest basis, a uniform 18-year children's threshold, and notification for all breaches. Copying a GDPR programme leaves real gaps."
+  - stem: "Why must consent withdrawal be modelled as first-class data that propagates downstream?"
+    options:
+      - "For marketing analytics"
+      - "Because a withdrawal that does not reach training and inference pipelines means the model still relies on data the principal has revoked"
+      - "Because the DPDP Board audits UI colours"
+      - "It need not; withdrawal is cosmetic"
+    answer: 1
+    explanation: "If withdrawal does not propagate into the pipelines, the system keeps using revoked data. Consent state must be first-class and flow downstream so revocation is actually honoured."

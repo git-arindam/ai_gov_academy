@@ -1,0 +1,41 @@
+questions:
+  - stem: "In governed MLOps, how should a prompt change be treated?"
+    options:
+      - "As an untracked config tweak"
+      - "As a versioned, gated release — a prompt change is a release"
+      - "As irrelevant to governance"
+      - "As requiring no evaluation"
+    answer: 1
+    explanation: "Prompts and eval sets are versioned, gated release artifacts. An ungated prompt edit is a silent behaviour change that bypasses the controls a code release would face."
+  - stem: "How does the pipeline decide how heavy the promotion gate should be?"
+    options:
+      - "The gate is identical for all systems"
+      - "It reads the risk tier from the registry and applies lightweight checks for Tier 1, the full precondition set for high-risk"
+      - "The model owner chooses at deploy time"
+      - "It is decided by the vendor"
+    answer: 1
+    explanation: "Gating is tier-aware: the gate reads the tier from the registry so effort is proportionate — light checks for minimal-risk, full preconditions for high-risk systems."
+  - stem: "What runs in CI to block promotion of a failing model?"
+    options:
+      - "Only unit tests on application code"
+      - "Automated evaluation against quality thresholds and adversarial (red-team) regression"
+      - "A manual sign-off email"
+      - "Nothing; CI is code-only"
+    answer: 1
+    explanation: "Evaluation thresholds and red-team regression run automatically in CI; failing either blocks promotion — extending CI/CD checks to models, prompts, and evals, not just code."
+  - stem: "How is conformity evidence produced in a governed pipeline?"
+    options:
+      - "Reconstructed manually before each audit"
+      - "Emitted automatically as a build artifact — lineage, eval results, approvals, and versions flow to the evidence store"
+      - "Stored only in the developer's notebook"
+      - "Not produced at all"
+    answer: 1
+    explanation: "Evidence is captured automatically as a by-product of the pipeline, so conformity documentation is a build artifact rather than an audit-time scramble."
+  - stem: "What is the 'manual governance at delivery speed' anti-pattern?"
+    options:
+      - "Automating too much"
+      - "Relying on human review steps that cannot keep pace with automated delivery, so governance is skipped or rubber-stamped"
+      - "Using CI/CD"
+      - "Versioning prompts"
+    answer: 1
+    explanation: "When delivery is automated but governance is manual, the human gate becomes the bottleneck and gets bypassed or rubber-stamped. Governance must be automated into the pipeline to keep pace."

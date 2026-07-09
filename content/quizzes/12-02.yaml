@@ -1,0 +1,41 @@
+questions:
+  - stem: "Under Article 27, who is required to complete a Fundamental Rights Impact Assessment (FRIA)?"
+    options:
+      - "Every provider of any AI system"
+      - "Deployers that are public bodies or private providers of public services, plus all deployers of Annex III credit-scoring (5b) and life/health insurance (5c) systems"
+      - "Only the European Commission"
+      - "Any user of a chatbot"
+    answer: 1
+    explanation: "The FRIA duty falls on deployers that are public-law bodies or private providers of public services, and on all deployers of the named Annex III credit-scoring and life/health-insurance categories — not on every high-risk deployer."
+  - stem: "When must the FRIA be performed?"
+    options:
+      - "Any time within the first year of use"
+      - "Before the first use of the high-risk system"
+      - "Only after an incident"
+      - "At model retirement"
+    answer: 1
+    explanation: "Article 27 ties the FRIA to the first use of the system, so its findings can still shape the deployment; it must be updated if elements later change."
+  - stem: "How does a FRIA relate to a GDPR DPIA?"
+    options:
+      - "They are identical"
+      - "The FRIA complements the DPIA where they overlap; a DPIA is about data, a FRIA about people and their fundamental rights"
+      - "A DPIA replaces the FRIA entirely"
+      - "They cannot both be done"
+    answer: 1
+    explanation: "Where an element is already met by a GDPR DPIA, the FRIA complements it rather than duplicating it. But the FRIA adds rights-specific content — affected groups, harms, oversight, and redress — that a DPIA does not."
+  - stem: "Which FRIA element is most often skipped but does real governance work?"
+    options:
+      - "The system's architecture diagram"
+      - "The measures to take if risks materialise — including a concrete complaint/redress mechanism"
+      - "The vendor's licence terms"
+      - "The cloud region"
+    answer: 1
+    explanation: "Element 6 — measures if risks materialise, with a named redress route — is where the FRIA becomes protective rather than performative. A redress mechanism an affected person can actually use is the test."
+  - stem: "What is the 'FRIA = DPIA rebadged' anti-pattern?"
+    options:
+      - "Running a DPIA and a FRIA together"
+      - "Submitting a data-protection assessment under a new title, without the rights, affected-groups, oversight, and redress content a FRIA requires"
+      - "Reusing a prior FRIA in a similar case"
+      - "Notifying the market surveillance authority"
+    answer: 1
+    explanation: "A FRIA is not a relabelled DPIA. It must address fundamental rights, the persons and groups affected, human oversight, and redress — content a data-focused DPIA does not cover."

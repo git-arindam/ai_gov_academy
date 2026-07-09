@@ -1,0 +1,41 @@
+questions:
+  - stem: "Why does retrieval-augmented generation (RAG) shift a large part of the risk profile?"
+    options:
+      - "It makes the model larger"
+      - "It moves risk into the knowledge and retrieval layer — entitlements, index integrity, and injected content"
+      - "It removes the need for guardrails"
+      - "It only affects latency"
+    answer: 1
+    explanation: "RAG grounds answers in an external store, so the store and retrieval path become the risk surface: who is entitled to what, whether the index is poisoned or stale, and whether retrieved text carries hidden instructions."
+  - stem: "What does 'entitlement-aware retrieval' require?"
+    options:
+      - "Retrieve everything, then filter the generated answer"
+      - "Filter to the requesting user's entitlements BEFORE retrieval, so the candidate set only ever contains permitted content"
+      - "Encrypt the vector store"
+      - "Let the model decide what the user may see"
+    answer: 1
+    explanation: "Apply entitlements at query time (filter-before-retrieve). Retrieving broadly and post-filtering the answer risks the model leaking content the user was never cleared to see."
+  - stem: "How should retrieved content be treated with respect to the model's instructions?"
+    options:
+      - "As trusted instructions"
+      - "As untrusted data — delimited from instructions, with embedded directives stripped or neutralised"
+      - "As the system prompt"
+      - "As always safe if it comes from an internal source"
+    answer: 1
+    explanation: "Retrieved text is data, not commands. Delimiting it and stripping embedded directives defends against indirect prompt injection (e.g., instructions hidden in a document)."
+  - stem: "In the RAG chapter, why require citations on every answer?"
+    options:
+      - "For legal branding"
+      - "So claims are traceable to sources — an uncited claim is treated as a hallucination risk"
+      - "To slow the model down"
+      - "Because regulators mandate a specific citation format"
+    answer: 1
+    explanation: "Attribution makes answers verifiable against their sources; an unciteable claim cannot be grounded and is therefore a hallucination risk."
+  - stem: "What is the 'flat index' anti-pattern?"
+    options:
+      - "An index stored in a single file"
+      - "A shared index with no entitlement segmentation, so retrieval can surface content across permission boundaries"
+      - "An index that is too small"
+      - "Using more than one vector store"
+    answer: 1
+    explanation: "A flat index ignores entitlements, letting retrieval pull content a user should not access. Entitlement-aware retrieval (filter-before-retrieve) is the fix."

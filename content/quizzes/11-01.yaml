@@ -1,0 +1,41 @@
+questions:
+  - stem: "What is the core recommendation for AI governance in banking?"
+    options:
+      - "Build a brand-new AI regime separate from existing risk functions"
+      - "Extend existing model risk management (MRM) to cover AI/ML, GenAI, and agentic use cases"
+      - "Outsource it to a vendor"
+      - "Wait for a dedicated AI regulator"
+    answer: 1
+    explanation: "Banks already run rigorous MRM. The efficient path is extending that discipline — inventory, validation, monitoring — to AI, GenAI, and agentic systems rather than standing up a parallel regime."
+  - stem: "Why is banking better positioned than most sectors for AI governance?"
+    options:
+      - "It has fewer regulations"
+      - "It already has mature model risk management and a three-lines-of-defence structure to build on"
+      - "It uses no AI"
+      - "Its models are always low-risk"
+    answer: 1
+    explanation: "Existing MRM (validation, monitoring, documentation) and the three-lines-of-defence model give banks a ready foundation; AI governance extends rather than invents these."
+  - stem: "Under the EU AI Act, which common banking models frequently land in the high-risk tier?"
+    options:
+      - "Marketing spend optimisers"
+      - "Credit scoring, insurance underwriting, and (via essential-services/fraud contexts) certain fraud models"
+      - "Internal chatbots only"
+      - "None — banking is exempt"
+    answer: 1
+    explanation: "Creditworthiness assessment is expressly Annex III high-risk; insurance and certain fraud/essential-service uses often qualify too. The inventory must be classified against the Act."
+  - stem: "What is the 'GenAI is not a model' anti-pattern?"
+    options:
+      - "Claiming GenAI is more than a model"
+      - "Excluding GenAI and agentic systems from the MRM inventory and validation because they don't look like traditional models"
+      - "Refusing to use GenAI"
+      - "Treating GenAI as high-risk"
+    answer: 1
+    explanation: "Treating GenAI/agentic systems as outside MRM leaves them ungoverned. The control is bringing all AI — including GenAI and agents — into the MRM inventory and validation."
+  - stem: "How does a credit model sit under three regimes at once, and how is that evidenced efficiently?"
+    options:
+      - "It is only under the EU AI Act"
+      - "EU AI Act (high-risk), banking MRM, and DPDP fairness — evidenced once via an extended validation pack that serves all three"
+      - "By producing three separate evidence packs"
+      - "It is exempt from DPDP"
+    answer: 1
+    explanation: "A credit model is EU high-risk, an MRM concern, and a DPDP fairness matter. Adding EU classification/conformity and DPDP consent/fairness evidence to the existing validation pack satisfies all three once."

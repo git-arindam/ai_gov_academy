@@ -1,0 +1,41 @@
+questions:
+  - stem: "How does AI red-teaming differ from benchmark evaluation and penetration testing?"
+    options:
+      - "It is identical to both"
+      - "It is adversarial and harm-focused — probing for harmful behaviour and misuse, distinct from measuring benchmark accuracy or testing network/infrastructure security"
+      - "It only runs once at launch"
+      - "It replaces monitoring"
+    answer: 1
+    explanation: "Benchmark evaluation measures capability/accuracy; pen-testing targets infrastructure. Red-teaming adversarially probes the AI system for harmful outputs, jailbreaks, injection, and misuse — a different objective."
+  - stem: "How should a red-team exercise be scoped?"
+    options:
+      - "Generically, the same for every system"
+      - "Around the system's architecture (chat / RAG / agentic) and its harm model"
+      - "Only around cost"
+      - "By copying a competitor's test plan"
+    answer: 1
+    explanation: "Scope by architecture and harm model: chat-only invites jailbreaks and disclosure; RAG adds indirect injection and entitlement leakage; agentic adds tool misuse and excessive agency."
+  - stem: "Findings should be triaged by which two factors?"
+    options:
+      - "Cost and vendor"
+      - "Severity and reachability — fixing the reachable ones first"
+      - "Popularity and age"
+      - "Alphabetical order"
+    answer: 1
+    explanation: "Prioritise by severity and reachability so effort targets the vulnerabilities actually exploitable in the deployed system, not just theoretically severe ones."
+  - stem: "What makes red-teaming produce the evidence the EU AI Act and NIST expect?"
+    options:
+      - "A single dramatic jailbreak demo"
+      - "Running it as a scheduled fix-and-retest loop and retaining findings and remediations as evidence"
+      - "Publishing results externally"
+      - "Testing only before launch"
+    answer: 1
+    explanation: "A scheduled loop — scope, test, triage, fix, retest, retain — generates durable evidence of robustness. A one-off stunt with no remediation does not."
+  - stem: "What is the 'red-team without remediation' anti-pattern?"
+    options:
+      - "Red-teaming too often"
+      - "Producing findings that are never fixed or retested, so the exercise generates reports but not risk reduction"
+      - "Using automated tools"
+      - "Involving external testers"
+    answer: 1
+    explanation: "Findings that are not remediated and retested change nothing. Red-teaming only reduces risk when it closes the loop with fixes and regression retests."

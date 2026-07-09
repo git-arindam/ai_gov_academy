@@ -1,0 +1,41 @@
+questions:
+  - stem: "How does the healthcare playbook recommend splitting an AI portfolio?"
+    options:
+      - "By vendor and cost"
+      - "Into clinical, administrative, and patient-facing use — the split sets the control load"
+      - "By programming language"
+      - "By cloud region"
+    answer: 1
+    explanation: "Clinical AI (often a regulated device), administrative AI (touches the record and sensitive data), and patient-facing generative AI (acute hallucination risk) each carry a different governance load, so the split is the first move."
+  - stem: "Under EU AI Act Article 6(1), when is a medical-device AI (MDAI) high-risk?"
+    options:
+      - "Whenever it uses a neural network"
+      - "When it is a medical device or safety component AND is subject to third-party (notified-body) conformity assessment under the MDR/IVDR"
+      - "Only if it is patient-facing"
+      - "Never — medical devices are exempt"
+    answer: 1
+    explanation: "Article 6(1) makes an MDAI high-risk when it is a device (or safety component of one) and requires notified-body conformity assessment under MDR/IVDR — which most clinical AI (Class IIa/B and above) does."
+  - stem: "According to MDCG 2025-6, how should manufacturers handle overlapping MDR/IVDR and AI Act duties?"
+    options:
+      - "Run two entirely separate compliance programmes"
+      - "Integrate the AI Act duties (data governance, transparency, human oversight, post-market monitoring) into the existing device quality-management system; the MDR/IVDR manufacturer is the AI Act provider"
+      - "Ignore the AI Act for devices"
+      - "Apply Annex III instead of Annex I"
+    answer: 1
+    explanation: "MDCG 2025-6 clarifies that the manufacturer is the AI Act provider, that Annex I prevails where both apply, and that AI Act duties should be folded into the device QMS to avoid duplication."
+  - stem: "Why is patient-facing generative AI the sharpest healthcare risk even when it is not a regulated device?"
+    options:
+      - "It is the most expensive"
+      - "A fluent, confident, wrong answer (hallucination) acting on a health decision is a direct patient-safety hazard — the WHO's central caution"
+      - "It is always slow"
+      - "It cannot be monitored"
+    answer: 1
+    explanation: "The WHO's LMM guidance warns that patient-facing generative output can be confidently wrong; acting on it risks direct clinical harm. Controls are scope limits, grounding, non-diagnostic framing, and human escalation."
+  - stem: "What is the 'AI as the clinician' anti-pattern?"
+    options:
+      - "Using AI to assist clinicians"
+      - "Letting a model's output stand as a clinical decision without an accountable clinician who can see the basis and override it"
+      - "Training clinicians on AI"
+      - "Documenting AI use in the record"
+    answer: 1
+    explanation: "Clinical AI is decision-support, not decision-maker. An accountable clinician must remain in the loop, able to see the basis and override — oversight that cannot change the outcome is not oversight."

@@ -1,0 +1,41 @@
+questions:
+  - stem: "The Responsible AI principles in this chapter are drawn primarily from which sources?"
+    options:
+      - "A single vendor's framework"
+      - "OECD, NIST, and NITI Aayog"
+      - "Only the EU AI Act"
+      - "Internal company policy alone"
+    answer: 1
+    explanation: "The principles synthesise the OECD AI Principles, the NIST framing of trustworthiness, and NITI Aayog's Responsible AI approach for India — giving the dual EU + India spine its principled base."
+  - stem: "What does the chapter say turns a principle into governance rather than a poster?"
+    options:
+      - "Publishing it on the website"
+      - "Binding it to a control, a named owner, and an evidence artifact"
+      - "Getting board approval of the wording"
+      - "Translating it into multiple languages"
+    answer: 1
+    explanation: "A principle governs only when it maps to an operational control, has an accountable owner, and produces evidence. Without all three it is unenforceable."
+  - stem: "What is 'principle-washing'?"
+    options:
+      - "Cleaning training data of bias"
+      - "Publishing principles that have no control, owner, or evidence behind them"
+      - "Rewriting principles annually"
+      - "Applying principles only to high-risk systems"
+    answer: 1
+    explanation: "Principle-washing is the appearance of responsibility — a published set of principles — with none of the controls, ownership, or evidence that would make them real."
+  - stem: "How can a single fairness assessment serve both EU and India obligations?"
+    options:
+      - "It cannot; they require entirely separate work"
+      - "The same bias-testing evidence supports the EU's data-governance duty and India's SDF algorithmic-fairness assessment"
+      - "Only if the model is deployed solely in the EU"
+      - "Only for minimal-risk systems"
+    answer: 1
+    explanation: "Bias testing across subgroups produces a dated fairness report that satisfies the EU AI Act data-governance/bias-examination expectation and India's SDF algorithmic-fairness assessment at once — one evidence set, two regimes."
+  - stem: "Under the chapter's EU ↔ India comparison, human oversight is a binding requirement under which regime?"
+    options:
+      - "India DPDP, explicitly"
+      - "The EU AI Act (Article 14); in India it is largely advisory with sector overlays"
+      - "Neither"
+      - "Both identically"
+    answer: 1
+    explanation: "Human oversight is an explicit Article 14 requirement under the EU AI Act. In India it is currently advisory, arriving mainly through sector overlays rather than a single statutory AI duty."

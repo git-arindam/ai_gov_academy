@@ -1,0 +1,41 @@
+questions:
+  - stem: "Why can prompt injection not be fully solved by writing a better system prompt?"
+    options:
+      - "Because system prompts are too short"
+      - "Because the model cannot reliably distinguish trusted instructions from untrusted content in the same context window"
+      - "Because prompts are encrypted"
+      - "Because vendors forbid long prompts"
+    answer: 1
+    explanation: "Injection is structural: instructions and data share one channel, so retrieved or user content can be read as instructions. The control is segregating untrusted content and constraining downstream actions, not a cleverer prompt."
+  - stem: "How does non-determinism change how you test and accept an LLM feature?"
+    options:
+      - "You test once and pass/fail"
+      - "You govern statistically — evaluation sets, production sampling, and acceptance thresholds rather than a single pass/fail run"
+      - "You stop testing entirely"
+      - "You only test latency"
+    answer: 1
+    explanation: "Because outputs vary run to run, a single pass is not evidence. You need evaluation sets, ongoing sampling in production, and threshold-based acceptance."
+  - stem: "The chapter's headline framing of LLM risk is best summarised as what?"
+    options:
+      - "Slow, obvious errors"
+      - "Fluent, confident error at scale, governed by the control envelope rather than model choice"
+      - "A hardware reliability problem"
+      - "Purely a cost problem"
+    answer: 1
+    explanation: "LLMs produce fluent, confident output that can be wrong at scale. Risk is managed by the input/output control envelope around the model, not by which model you pick."
+  - stem: "When does RAG reduce risk, and what new risk does it introduce?"
+    options:
+      - "It reduces cost; it adds latency only"
+      - "It grounds factual tasks in trusted sources (reducing hallucination) but adds a retrieval/vector-store attack surface that must be access-controlled"
+      - "It eliminates all risk"
+      - "It only helps with agentic systems"
+    answer: 1
+    explanation: "Grounding with RAG and requiring citations reduces hallucination, but the vector store and retrieval path become a security boundary — vulnerable to poisoning and indirect injection — that needs access control and content vetting."
+  - stem: "What is the 'prompt-only security' anti-pattern?"
+    options:
+      - "Using no prompts"
+      - "Relying on instructions in the system prompt as the security control, instead of output guardrails, content segregation, and action constraints"
+      - "Writing prompts in code"
+      - "Sharing prompts with users"
+    answer: 1
+    explanation: "Treating the system prompt as the security boundary fails because untrusted content can override it. Real controls are the surrounding envelope: guardrails, segregation of untrusted content, and constrained actions."

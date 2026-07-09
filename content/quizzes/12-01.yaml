@@ -1,0 +1,41 @@
+questions:
+  - stem: "What is the primary purpose of the AI use-case intake gate?"
+    options:
+      - "To slow down all AI projects equally"
+      - "To make discovery unavoidable and route each use case to proportionate controls before build begins"
+      - "To replace the legal team"
+      - "To rank vendors"
+    answer: 1
+    explanation: "The gate turns governance into an early-stage router: nothing gets data, budget, or an endpoint until it is classified, so risk is caught while it is still cheap to shape rather than discovered later."
+  - stem: "When scoring a use case across the six risk dimensions, how is the overall tier determined?"
+    options:
+      - "The average of all six dimensions"
+      - "The highest single dimension — risk does not average out"
+      - "The lowest dimension"
+      - "The most common value"
+    answer: 1
+    explanation: "The tier is the highest single dimension. Averaging would let one genuinely high-risk factor be diluted by benign ones, defeating the purpose of triage."
+  - stem: "What happens when the prohibited-practice screen flags an Article 5 use?"
+    options:
+      - "It adds one point to the score"
+      - "The use case is blocked outright and escalated to Legal and ethics, regardless of any other score"
+      - "It is routed to Tier 2"
+      - "It is logged and allowed"
+    answer: 1
+    explanation: "A prohibited-practice flag overrides the score entirely — the use case is blocked and escalated. No combination of other answers can rescue a prohibited use."
+  - stem: "What makes an intake gate genuinely mandatory rather than advisory?"
+    options:
+      - "Sending reminder emails"
+      - "Wiring it to something teams need — production data access, a deployment endpoint, or budget release"
+      - "Making the form shorter"
+      - "Board endorsement of the policy"
+    answer: 1
+    explanation: "A gate has teeth only when it owns a resource teams require. Attaching it to data access, an endpoint, or budget makes completion automatic; an optional form gets skipped by the busy teams that most need it."
+  - stem: "Which control set does a Tier 3 (High) use case require that Tier 2 does not?"
+    options:
+      - "Only an inventory record"
+      - "DPIA, fairness assessment, human-oversight design, model card, conformity assessment, and post-market monitoring, gated by the governance body"
+      - "A user-facing AI disclosure only"
+      - "Nothing additional"
+    answer: 1
+    explanation: "Tier 3 attaches the full high-risk control set — DPIA, fairness assessment, human oversight, model card, conformity assessment, monitoring — with a governance-body go/no-go, whereas Tier 2 adds only transparency and basic monitoring."

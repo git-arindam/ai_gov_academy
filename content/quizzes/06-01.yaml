@@ -1,0 +1,41 @@
+questions:
+  - stem: "How does an agentic system change the AI risk profile relative to a chat model?"
+    options:
+      - "It makes outputs longer"
+      - "It shifts risk from outputs (words) to actions (effects on real systems)"
+      - "It removes the need for guardrails"
+      - "It only changes latency"
+    answer: 1
+    explanation: "A chat model produces words; an agent takes actions via tools. Risk moves from what it says to what it does, so controls must gate actions, not just filter text."
+  - stem: "OWASP's 'excessive agency' decomposes into which three components?"
+    options:
+      - "Speed, cost, and accuracy"
+      - "Excessive functionality, excessive permissions, and excessive autonomy"
+      - "Prompt, retrieval, and output"
+      - "Training, tuning, and inference"
+    answer: 1
+    explanation: "Excessive agency = too many tools (functionality), too broad privileges (permissions), and acting without human check (autonomy). Each has its own control: fewest tools, least privilege, and action gating."
+  - stem: "What does 'AI proposes, deterministic code verifies, human executes' mean operationally?"
+    options:
+      - "Humans write all the code the AI runs"
+      - "The agent suggests an action, deterministic checks validate it against rules, and a human authorises high-impact/irreversible actions"
+      - "The AI executes first and asks later"
+      - "Code replaces the human entirely"
+    answer: 1
+    explanation: "It is a layered control: the model proposes, non-probabilistic code verifies against explicit constraints, and a human retains execution authority for high-impact or irreversible actions."
+  - stem: "How should autonomy be granted to an agent?"
+    options:
+      - "Globally, once, at deployment"
+      - "Per action-type, earned from monitored reliability evidence, and gated by reversibility and blast radius"
+      - "By the model itself at runtime"
+      - "Never — agents must be fully manual"
+    answer: 1
+    explanation: "Autonomy is earned per action-type from demonstrated reliability and calibrated to reversibility and blast radius. Granting blanket global autonomy is the anti-pattern."
+  - stem: "Where should least privilege be enforced for agent tools?"
+    options:
+      - "At the application layer only"
+      - "At the tool layer — scoping each tool's privileges to the task and the delegating user"
+      - "Nowhere; agents need broad access"
+      - "Only in the UI"
+    answer: 1
+    explanation: "Least privilege belongs at the tool layer: give the agent the fewest tools the task needs and scope each tool's permissions to the task and delegating user, rather than granting broad app-level access."

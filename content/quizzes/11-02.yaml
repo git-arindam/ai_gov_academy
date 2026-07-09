@@ -1,0 +1,41 @@
+questions:
+  - stem: "Which insurance AI use case is explicitly high-risk under the EU AI Act, and what extra duty attaches to its deployers?"
+    options:
+      - "Marketing personalisation; a cookie banner"
+      - "Risk assessment and pricing in life and health insurance (Annex III); deployers must perform a Fundamental Rights Impact Assessment (FRIA) before first use"
+      - "Fraud detection; no extra duty"
+      - "Claims chatbots; CE marking"
+    answer: 1
+    explanation: "Life/health risk assessment and pricing is named in Annex III (point 5(c)); because it is also named in Article 27, deployers must complete a FRIA before first use, on top of the full high-risk obligation set."
+  - stem: "What does EIOPA's August 2025 Opinion on AI governance do — and deliberately not do?"
+    options:
+      - "It creates new binding AI rules for insurers"
+      - "It tells supervisors how to read existing law (Solvency II, IDD, DORA) in light of AI, introducing no new rules and excluding prohibited and high-risk systems"
+      - "It replaces the EU AI Act for insurance"
+      - "It bans AI in underwriting"
+    answer: 1
+    explanation: "EIOPA's opinion is interpretive: it applies existing insurance law to AI with proportionate, principle-based expectations. It adds no new rules and explicitly excludes prohibited and high-risk systems (which the AI Act governs directly)."
+  - stem: "What single anchor unifies the EU, EIOPA, DPDP, and IRDAI expectations for insurers?"
+    options:
+      - "Maximising underwriting profit"
+      - "Fair treatment of policyholders"
+      - "Model accuracy alone"
+      - "Cloud residency"
+    answer: 1
+    explanation: "Fair treatment of policyholders is the conduct duty every regime shares. Building the control set around it satisfies the EU Act, EIOPA, DPDP, and IRDAI expectations together."
+  - stem: "Why did EIOPA flag granular AI pricing as a consumer-protection concern?"
+    options:
+      - "It is too inaccurate"
+      - "More granular segmentation can improve insurability for some while pricing vulnerable groups out of cover"
+      - "It is too slow"
+      - "It uses too much compute"
+    answer: 1
+    explanation: "Highly granular pricing can erode risk-pooling, raising premiums enough to price vulnerable cohorts out of insurance — a fairness/insurability harm EIOPA specifically highlighted."
+  - stem: "What is the 'aggregate-accuracy fairness' anti-pattern?"
+    options:
+      - "Measuring accuracy too often"
+      - "Judging fairness by overall accuracy while ignoring disparate outcomes across subgroups (e.g., false positives on legitimate claimants)"
+      - "Using subgroup metrics"
+      - "Reporting accuracy to the board"
+    answer: 1
+    explanation: "A model can be accurate in aggregate yet unfair to subgroups. Fairness must be monitored across subgroups in pricing, claims, and fraud — not inferred from headline accuracy."

@@ -1,0 +1,409 @@
+# =====================================================================
+# chapter-ledger.yaml - CANONICAL production ledger (regenerated)
+# review_due derived from volatility: high=90d, medium=180d, low=365d.
+# =====================================================================
+chapters:
+- slug: 01-01-ai-systems-lifecycle
+  title: The Enterprise AI System Lifecycle
+  part: 1
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-07-08'
+  owner: Author Agent
+  volatility: low
+  cross_links_out:
+  - 01-02-taxonomy-of-ai
+  - 03-01-operating-models
+  - 04-01-eu-ai-act-risk-classification
+  - 04-04-iso-42001
+- slug: 01-02-taxonomy-of-ai
+  title: A Working Taxonomy of AI for Governance
+  part: 1
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-07-08'
+  owner: Author Agent
+  volatility: low
+  cross_links_out:
+  - 01-01-ai-systems-lifecycle
+  - 02-01-responsible-ai-principles
+  - 06-01-agentic-autonomy-gating
+- slug: 02-01-responsible-ai-principles
+  title: Responsible AI Principles and Their Operational Meaning
+  part: 2
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-07-08'
+  owner: Author Agent
+  volatility: low
+  cross_links_out:
+  - 01-02-taxonomy-of-ai
+  - 03-01-operating-models
+  - 04-02-nist-ai-rmf
+- slug: 03-01-operating-models
+  title: AI Governance Operating Models
+  part: 3
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-07-08'
+  owner: Author Agent
+  volatility: low
+  cross_links_out:
+  - 02-01-responsible-ai-principles
+  - 03-02-roles-raci
+  - 04-01-eu-ai-act-risk-classification
+  - 09-01-current-state-assessment
+- slug: 03-02-roles-raci
+  title: Roles, Accountability and the AI Governance RACI
+  part: 3
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-07-08'
+  owner: Author Agent
+  volatility: low
+  cross_links_out:
+  - 03-01-operating-models
+  - 04-01-eu-ai-act-risk-classification
+  - 04-02-nist-ai-rmf
+  - 13-01-credit-scoring-case
+- slug: 04-01-eu-ai-act-risk-classification
+  title: The EU AI Act Risk-Classification Framework
+  part: 4
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2026-10-06'
+  owner: Author Agent
+  volatility: high
+  cross_links_out:
+  - 03-01-operating-models
+  - 04-02-nist-ai-rmf
+  - 04-03-india-dpdp-ai
+  - 04-04-iso-42001
+  - 12-01-use-case-intake-template
+  - 13-01-credit-scoring-case
+  defines_terms:
+  - high-risk-ai-system
+  - annex-iii
+  - conformity-assessment
+  - ce-marking
+  - risk-tiering
+  notes: Golden-reference chapter. Timeline reflects the Digital Omnibus on AI (Council approval 29 Jun
+    2026); high-risk Annex III deferred to 2 Dec 2027, Annex I to 2 Aug 2028. Re-verify dates each cycle.
+- slug: 04-02-nist-ai-rmf
+  title: The NIST AI Risk Management Framework
+  part: 4
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 04-01-eu-ai-act-risk-classification
+  - 04-04-iso-42001
+  - 05-01-llm-risk-surface
+- slug: 04-03-india-dpdp-ai
+  title: India's DPDP Act and the AI Governance Overlay
+  part: 4
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2026-10-06'
+  owner: Author Agent
+  volatility: high
+  cross_links_out:
+  - 04-01-eu-ai-act-risk-classification
+  - 04-02-nist-ai-rmf
+  - 11-01-banking-capital-markets
+- slug: 04-04-iso-42001
+  title: 'ISO/IEC 42001: The AI Management System'
+  part: 4
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-07-08'
+  owner: Author Agent
+  volatility: low
+  cross_links_out:
+  - 04-02-nist-ai-rmf
+  - 04-03-india-dpdp-ai
+  - 08-01-governance-reference-architecture
+- slug: 05-01-llm-risk-surface
+  title: The LLM Risk Surface
+  part: 5
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 04-02-nist-ai-rmf
+  - 06-01-agentic-autonomy-gating
+  - 07-01-owasp-llm-top10
+- slug: 05-02-rag-governance
+  title: Governing Retrieval-Augmented Generation (RAG)
+  part: 5
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 05-01-llm-risk-surface
+  - 07-01-owasp-llm-top10
+  - 08-01-governance-reference-architecture
+- slug: 06-01-agentic-autonomy-gating
+  title: Autonomy Gating for Agentic Systems
+  part: 6
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 05-01-llm-risk-surface
+  - 07-01-owasp-llm-top10
+  - 08-01-governance-reference-architecture
+- slug: 06-02-multi-agent-governance
+  title: Governing Multi-Agent Systems
+  part: 6
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 06-01-agentic-autonomy-gating
+  - 07-01-owasp-llm-top10
+  - 08-01-governance-reference-architecture
+- slug: 07-01-owasp-llm-top10
+  title: OWASP Top 10 for LLM Applications
+  part: 7
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2026-10-06'
+  owner: Author Agent
+  volatility: high
+  cross_links_out:
+  - 05-01-llm-risk-surface
+  - 06-01-agentic-autonomy-gating
+  - 08-01-governance-reference-architecture
+- slug: 07-02-ai-red-teaming
+  title: AI Red-Teaming
+  part: 7
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 04-02-nist-ai-rmf
+  - 05-01-llm-risk-surface
+  - 06-02-multi-agent-governance
+  - 07-01-owasp-llm-top10
+- slug: 08-01-governance-reference-architecture
+  title: An AI Governance Reference Architecture
+  part: 8
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-07-08'
+  owner: Author Agent
+  volatility: low
+  cross_links_out:
+  - 04-04-iso-42001
+  - 09-01-current-state-assessment
+  - 10-01-tooling-landscape
+- slug: 08-02-governance-in-mlops
+  title: Embedding Governance in MLOps and LLMOps
+  part: 8
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-07-08'
+  owner: Author Agent
+  volatility: low
+  cross_links_out:
+  - 07-02-ai-red-teaming
+  - 08-01-governance-reference-architecture
+  - 12-01-use-case-intake-template
+- slug: 09-01-current-state-assessment
+  title: Running an AI Governance Current-State Assessment
+  part: 9
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-07-08'
+  owner: Author Agent
+  volatility: low
+  cross_links_out:
+  - 03-01-operating-models
+  - 08-01-governance-reference-architecture
+  - 12-01-use-case-intake-template
+- slug: 09-02-ai-governance-pov
+  title: Crafting an AI Governance Point of View
+  part: 9
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-07-08'
+  owner: Author Agent
+  volatility: low
+  cross_links_out:
+  - 03-01-operating-models
+  - 04-01-eu-ai-act-risk-classification
+  - 04-03-india-dpdp-ai
+  - 09-01-current-state-assessment
+- slug: 10-01-tooling-landscape
+  title: The AI Governance Tooling Landscape
+  part: 10
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 08-01-governance-reference-architecture
+  - 09-01-current-state-assessment
+- slug: 10-02-tooling-evaluation
+  title: Evaluating and Selecting AI Governance Tooling
+  part: 10
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 08-01-governance-reference-architecture
+  - 09-01-current-state-assessment
+  - 10-01-tooling-landscape
+- slug: 11-01-banking-capital-markets
+  title: 'Playbook: Banking and Capital Markets'
+  part: 11
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 03-02-roles-raci
+  - 04-01-eu-ai-act-risk-classification
+  - 04-03-india-dpdp-ai
+  - 05-01-llm-risk-surface
+  - 13-01-credit-scoring-case
+- slug: 11-02-insurance
+  title: 'Playbook: Insurance'
+  part: 11
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 04-01-eu-ai-act-risk-classification
+  - 04-03-india-dpdp-ai
+  - 11-01-banking-capital-markets
+  - 13-01-credit-scoring-case
+- slug: 11-03-healthcare-life-sciences
+  title: 'Playbook: Healthcare and Life Sciences'
+  part: 11
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2026-10-06'
+  owner: Author Agent
+  volatility: high
+  cross_links_out:
+  - 04-01-eu-ai-act-risk-classification
+  - 04-03-india-dpdp-ai
+  - 11-01-banking-capital-markets
+  - 11-02-insurance
+  - 13-01-credit-scoring-case
+- slug: 12-01-use-case-intake-template
+  title: 'Template: AI Use-Case Intake and Risk Triage'
+  part: 12
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 04-01-eu-ai-act-risk-classification
+  - 06-01-agentic-autonomy-gating
+  - 09-01-current-state-assessment
+- slug: 12-02-fria-template
+  title: 'Template: Fundamental Rights Impact Assessment (FRIA)'
+  part: 12
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 04-01-eu-ai-act-risk-classification
+  - 11-02-insurance
+  - 12-01-use-case-intake-template
+  - 13-01-credit-scoring-case
+- slug: 12-03-model-card-template
+  title: 'Template: The AI Model Card'
+  part: 12
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-07-08'
+  owner: Author Agent
+  volatility: low
+  cross_links_out:
+  - 04-01-eu-ai-act-risk-classification
+  - 08-02-governance-in-mlops
+  - 12-01-use-case-intake-template
+  - 12-02-fria-template
+- slug: 13-01-credit-scoring-case
+  title: 'Case Study: Governing an AI Credit-Scoring Model'
+  part: 13
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 04-01-eu-ai-act-risk-classification
+  - 04-03-india-dpdp-ai
+  - 11-01-banking-capital-markets
+  - 12-01-use-case-intake-template
+- slug: 13-02-agentic-operations-case
+  title: 'Case Study: Governing an Agentic Customer-Operations System'
+  part: 13
+  status: published
+  version: 1.0.0
+  last_reviewed: '2026-07-08'
+  review_due: '2027-01-04'
+  owner: Author Agent
+  volatility: medium
+  cross_links_out:
+  - 05-02-rag-governance
+  - 06-01-agentic-autonomy-gating
+  - 06-02-multi-agent-governance
+  - 07-01-owasp-llm-top10
+  - 07-02-ai-red-teaming
+  - 12-01-use-case-intake-template
+  - 13-01-credit-scoring-case

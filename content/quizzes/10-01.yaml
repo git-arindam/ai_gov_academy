@@ -1,0 +1,41 @@
+questions:
+  - stem: "How does the chapter recommend mapping the AI governance tooling market?"
+    options:
+      - "By vendor brand and market share"
+      - "By capability category (the job to be done), keeping vendor choices swappable"
+      - "By price alone"
+      - "By analyst ranking"
+    answer: 1
+    explanation: "Reasoning by capability category — registry, evaluation, guardrails, observability, lineage, GRC, agent identity — keeps decisions durable and vendors swappable as this fast-churning market changes."
+  - stem: "What is the default build/buy/extend lean the chapter suggests?"
+    options:
+      - "Always build in-house"
+      - "Extend platforms you already own before buying net-new; buy commoditised, fast-moving capabilities"
+      - "Always buy the market leader"
+      - "Never integrate"
+    answer: 1
+    explanation: "Extend what you own (MLOps, observability, data platform, GRC, IAM) first; buy the commoditising, fast-moving pieces like evaluation and guardrails — weighting integration over feature lists."
+  - stem: "What is the 'dashboard governance' anti-pattern?"
+    options:
+      - "Using dashboards for monitoring"
+      - "Buying a monitoring dashboard that displays metrics but enforces no control, so it governs nothing"
+      - "Having too many dashboards"
+      - "Building dashboards in-house"
+    answer: 1
+    explanation: "A dashboard that only visualises without enforcing gates or controls governs nothing. Tools must integrate into the pipeline and enforce, not just display."
+  - stem: "What most often turns a purchased tool into shelfware?"
+    options:
+      - "High licence cost"
+      - "Lack of integration and no named operator to run it"
+      - "Too many features"
+      - "Open-source licensing"
+    answer: 1
+    explanation: "Tools become shelfware when they are not integrated into the delivery pipeline and no one owns operating them. Integration acceptance criteria and a named operator are the controls."
+  - stem: "Why reason by capability abstraction rather than committing to specific vendors?"
+    options:
+      - "To avoid paying for tools"
+      - "Because the market churns rapidly; abstraction keeps components swappable and reduces lock-in"
+      - "Because vendors are unreliable"
+      - "Because capabilities never change"
+    answer: 1
+    explanation: "The tooling market moves fast. A capability abstraction lets you swap the underlying product as the market evolves, limiting lock-in and keeping the architecture stable."

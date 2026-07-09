@@ -1,0 +1,598 @@
+# =====================================================================
+# term-registry.yaml - CANONICAL glossary (single source of truth)
+# One term, one definition. Chapters reference terms via [[wiki-links]];
+# the build resolves them to /glossary.html#slug and warns on undefined use.
+# provenance: reg | std | prac | opn | acad
+# =====================================================================
+terms:
+- slug: ai-system
+  term: AI system
+  provenance: reg
+  definition: 'A machine-based system designed to operate with varying levels of autonomy that
+    may exhibit adaptiveness after deployment and that, for explicit or implicit objectives,
+    infers from the input it receives how to generate outputs such as predictions, content,
+    recommendations or decisions that can influence physical or virtual environments. This is
+    the EU AI Act (Article 3) definition, deliberately aligned with the OECD definition of an
+    AI system.
+
+    '
+  see_also:
+  - gpai
+  - high-risk-ai-system
+- slug: high-risk-ai-system
+  term: High-risk AI system
+  provenance: reg
+  definition: 'Under the EU AI Act, an AI system that either (a) is a safety component of, or
+    is itself, a product covered by EU harmonised legislation listed in Annex I, or (b) falls
+    within one of the use cases listed in Annex III (e.g. biometrics, critical infrastructure,
+    education, employment, essential services including creditworthiness, law enforcement, migration,
+    and administration of justice). High-risk systems carry the Act''s heaviest obligations.
+
+    '
+  see_also:
+  - annex-iii
+  - conformity-assessment
+- slug: annex-iii
+  term: Annex III (use-based high-risk)
+  provenance: reg
+  definition: 'The EU AI Act annex enumerating stand-alone use cases that render an AI system
+    high-risk based on the context of use rather than its embedding in a regulated product.
+    Examples include AI used in recruitment, credit scoring, and access to essential public
+    services.
+
+    '
+  see_also:
+  - high-risk-ai-system
+- slug: gpai
+  term: General-purpose AI (GPAI) model
+  provenance: reg
+  definition: 'An AI model, including one trained with a large amount of data using self-supervision
+    at scale, that displays significant generality and is capable of competently performing
+    a wide range of distinct tasks, and that can be integrated into a variety of downstream
+    systems or applications. Foundation models and large language models are the archetypal
+    GPAI models.
+
+    '
+  see_also:
+  - ai-system
+  - systemic-risk
+- slug: systemic-risk
+  term: Systemic risk (GPAI)
+  provenance: reg
+  definition: 'A risk specific to the high-impact capabilities of general-purpose AI models
+    having a significant impact on the EU market due to their reach, or actual or reasonably
+    foreseeable negative effects on public health, safety, security, fundamental rights, or
+    society as a whole, that can propagate at scale.
+
+    '
+  see_also:
+  - gpai
+- slug: conformity-assessment
+  term: Conformity assessment
+  provenance: reg
+  definition: 'The process of demonstrating that a high-risk AI system meets the EU AI Act''s
+    requirements. It is performed either by the provider itself (internal control) or, for certain
+    systems, by an independent notified body, before the system is placed on the market and
+    reflected by affixing the CE marking.
+
+    '
+  see_also:
+  - ce-marking
+  - high-risk-ai-system
+- slug: ce-marking
+  term: CE marking
+  provenance: reg
+  definition: 'The conformity mark affixed to a high-risk AI system to indicate it complies
+    with the EU AI Act (and any other applicable EU legislation), enabling it to be placed on
+    the EU market.
+
+    '
+  see_also:
+  - conformity-assessment
+- slug: provider
+  term: Provider
+  provenance: reg
+  definition: 'Under the EU AI Act, the natural or legal person that develops an AI system or
+    GPAI model, or has one developed, and places it on the market or puts it into service under
+    its own name or trademark. Providers bear the bulk of high-risk obligations.
+
+    '
+  see_also:
+  - deployer
+- slug: deployer
+  term: Deployer
+  provenance: reg
+  definition: 'Under the EU AI Act, a natural or legal person using an AI system under its authority
+    in a professional capacity (formerly termed the "user"). Deployers have defined obligations
+    around human oversight, input data, and monitoring.
+
+    '
+  see_also:
+  - provider
+- slug: data-fiduciary
+  term: Data Fiduciary
+  provenance: reg
+  definition: 'Under India''s Digital Personal Data Protection (DPDP) Act, 2023, any person
+    who alone or with others determines the purpose and means of processing personal data —
+    functionally analogous to the GDPR "controller". Data Fiduciaries carry the Act''s core
+    obligations.
+
+    '
+  see_also:
+  - significant-data-fiduciary
+  - data-principal
+- slug: significant-data-fiduciary
+  term: Significant Data Fiduciary (SDF)
+  provenance: reg
+  definition: 'A class of Data Fiduciary notified by the Indian government based on factors
+    such as volume and sensitivity of data processed and risk to data principals. SDFs carry
+    enhanced obligations directly relevant to AI: appointing a Data Protection Officer, conducting
+    Data Protection Impact Assessments, undergoing annual audits, and performing algorithmic
+    fairness / due-diligence checks.
+
+    '
+  see_also:
+  - data-fiduciary
+  - dpia
+- slug: data-principal
+  term: Data Principal
+  provenance: reg
+  definition: 'Under the DPDP Act, the individual to whom the personal data relates — analogous
+    to the GDPR "data subject". Data Principals hold rights of access, correction, erasure,
+    grievance redressal, and nomination.
+
+    '
+  see_also:
+  - data-fiduciary
+- slug: dpia
+  term: Data Protection Impact Assessment (DPIA)
+  provenance: reg
+  definition: 'A structured assessment of the risks a processing activity poses to the rights
+    of data principals, together with the measures to manage them. Required of Significant Data
+    Fiduciaries under the DPDP Rules and a common control point where data-protection and AI-governance
+    obligations converge.
+
+    '
+  see_also:
+  - significant-data-fiduciary
+- slug: risk-tiering
+  term: Risk tiering
+  provenance: prac
+  definition: 'The practice of classifying each AI use case into a risk band at intake, so that
+    the depth of governance controls applied is proportionate to potential harm. The EU AI Act''s
+    four-tier taxonomy is the most influential formal example; most enterprise frameworks operate
+    an internal tiering that maps onto it.
+
+    '
+  see_also:
+  - high-risk-ai-system
+- slug: model-card
+  term: Model card
+  provenance: prac
+  definition: 'A standardised document describing an AI model''s intended use, training data,
+    performance across relevant subgroups, limitations, and ethical considerations. Originating
+    in academic research (Mitchell et al., 2019) and now widespread industry practice; it supports
+    the EU AI Act''s technical-documentation duties.
+
+    '
+  see_also:
+  - high-risk-ai-system
+- slug: human-oversight
+  term: Human oversight
+  provenance: reg
+  definition: 'The EU AI Act requirement that high-risk AI systems be designed so that natural
+    persons can effectively oversee them during use — including the ability to understand outputs,
+    intervene, and override or halt the system. It is the regulatory expression of the "human
+    in / on the loop" design principle.
+
+    '
+  see_also:
+  - high-risk-ai-system
+- slug: ai-lifecycle
+  term: AI system lifecycle
+  provenance: prac
+  definition: 'The end-to-end sequence of stages an AI system passes through — problem framing,
+    data sourcing, development and training, validation, deployment, monitoring, and retirement.
+    Governance controls attach to specific lifecycle stages rather than being applied once at
+    the end.
+
+    '
+  see_also:
+  - ai-system
+  - model-risk-management
+- slug: foundation-model
+  term: Foundation model
+  provenance: acad
+  definition: 'A model trained on broad data at scale that can be adapted to a wide range of
+    downstream tasks. In EU AI Act terms a foundation model is typically a general-purpose AI
+    model; the term originates in academic literature (Bommasani et al., 2021).
+
+    '
+  see_also:
+  - gpai
+  - ai-system
+- slug: responsible-ai
+  term: Responsible AI (RAI)
+  provenance: prac
+  definition: 'The practice of designing, developing, and operating AI systems in line with
+    a set of ethical principles — commonly fairness, transparency, accountability, privacy,
+    safety, and human oversight — translated into concrete controls and evidence rather than
+    aspirational statements.
+
+    '
+  see_also:
+  - ai-governance
+  - explainability
+- slug: ai-governance
+  term: AI governance
+  provenance: prac
+  definition: 'The system of policies, roles, decision rights, and controls through which an
+    organisation directs and oversees its use of AI so that it is lawful, ethical, and aligned
+    with strategy and risk appetite. Distinct from data governance, though the two share infrastructure.
+
+    '
+  see_also:
+  - responsible-ai
+  - three-lines-of-defence
+- slug: three-lines-of-defence
+  term: Three lines of defence
+  provenance: prac
+  definition: 'A risk-governance model separating (1) operational ownership of risk in the business,
+    (2) oversight functions such as risk and compliance, and (3) independent assurance via internal
+    audit. Widely adapted to structure accountability for AI risk.
+
+    '
+  see_also:
+  - ai-governance
+  - model-risk-management
+- slug: model-risk-management
+  term: Model risk management (MRM)
+  provenance: prac
+  definition: 'The discipline — mature in banking under supervisory guidance such as the US
+    Federal Reserve''s SR 11-7 — of managing the risk that a model is wrong or misused, through
+    independent validation, inventory, and ongoing monitoring. The natural home for AI model
+    governance in financial institutions.
+
+    '
+  see_also:
+  - ai-lifecycle
+  - high-risk-ai-system
+- slug: explainability
+  term: Explainability
+  provenance: prac
+  definition: 'The degree to which the reasons for an AI system''s output can be understood
+    by a human. Distinguished from interpretability (understanding the model''s internal mechanism);
+    both support the EU AI Act''s transparency and human-oversight duties.
+
+    '
+  see_also:
+  - human-oversight
+  - responsible-ai
+- slug: algorithmic-bias
+  term: Algorithmic bias
+  provenance: prac
+  definition: 'Systematic and unfair discrimination in an AI system''s outputs, arising from
+    biased training data, flawed design, or feedback loops. Addressed by the EU AI Act''s data-governance
+    duties and by India''s SDF algorithmic-fairness assessment.
+
+    '
+  see_also:
+  - responsible-ai
+  - dpia
+- slug: prompt-injection
+  term: Prompt injection
+  provenance: std
+  definition: 'An attack in which crafted input causes an LLM to follow an attacker''s instructions
+    instead of the developer''s. Direct injection manipulates the user prompt; indirect injection
+    hides instructions in retrieved content. Ranked LLM01 in the OWASP Top 10 for LLM Applications
+    (2025).
+
+    '
+  see_also:
+  - retrieval-augmented-generation
+  - guardrail
+- slug: retrieval-augmented-generation
+  term: Retrieval-augmented generation (RAG)
+  provenance: prac
+  definition: 'An architecture that supplements an LLM''s response with content retrieved from
+    an external knowledge base at query time, typically via a vector store. Reduces hallucination
+    but introduces its own risks (vector/embedding weaknesses, indirect prompt injection).
+
+    '
+  see_also:
+  - prompt-injection
+  - foundation-model
+- slug: red-teaming
+  term: AI red-teaming
+  provenance: prac
+  definition: 'Structured adversarial testing of an AI system to surface vulnerabilities, harmful
+    outputs, and failure modes before and after deployment. Referenced in the NIST Generative
+    AI Profile and increasingly expected of high-impact systems.
+
+    '
+  see_also:
+  - prompt-injection
+  - red-teaming
+- slug: ai-agent
+  term: AI agent
+  provenance: prac
+  definition: 'An AI system granted a degree of autonomy to plan and take actions — calling
+    tools, querying systems, or invoking other agents — to achieve a goal, rather than only
+    producing text. Autonomy is the governance-critical property.
+
+    '
+  see_also:
+  - excessive-agency
+  - autonomy-gating
+- slug: excessive-agency
+  term: Excessive agency
+  provenance: std
+  definition: 'The risk (OWASP LLM06:2025) that an AI system is granted more functionality,
+    permission, or autonomy than its task requires, so that a compromised or mistaken model
+    can take harmful actions. Broken down into excessive functionality, excessive permissions,
+    and excessive autonomy.
+
+    '
+  see_also:
+  - ai-agent
+  - autonomy-gating
+- slug: autonomy-gating
+  term: Autonomy gating
+  provenance: prac
+  definition: 'A control pattern that grants an agentic system autonomy in graduated tiers,
+    with human approval required above a defined impact threshold — the operational expression
+    of "AI proposes, deterministic code verifies, human executes".
+
+    '
+  see_also:
+  - ai-agent
+  - excessive-agency
+  - human-oversight
+- slug: guardrail
+  term: Guardrail
+  provenance: prac
+  definition: 'A runtime control that constrains an AI system''s inputs or outputs — input filtering,
+    output validation, topic or action restrictions — to keep behaviour within an approved envelope.
+    Complementary to, not a substitute for, model-level alignment.
+
+    '
+  see_also:
+  - prompt-injection
+  - human-oversight
+- slug: data-protection-board
+  term: Data Protection Board of India (DPBI)
+  provenance: reg
+  definition: 'The regulatory authority established under India''s DPDP Act to investigate breaches,
+    adjudicate complaints, and impose penalties. Appeals lie to the Telecom Disputes Settlement
+    and Appellate Tribunal (TDSAT).
+
+    '
+  see_also:
+  - data-fiduciary
+  - consent-manager
+- slug: consent-manager
+  term: Consent Manager
+  provenance: reg
+  definition: 'Under the DPDP framework, a registered intermediary through which a data principal
+    can give, manage, review, and withdraw consent. Consent-manager registration obligations
+    phase in from November 2026.
+
+    '
+  see_also:
+  - data-principal
+  - data-protection-board
+- slug: ai-management-system
+  term: AI management system (AIMS)
+  provenance: std
+  definition: 'The set of interrelated organisational elements — policy, objectives, roles,
+    and processes — used to direct and control an organisation''s AI activities. ISO/IEC 42001:2023
+    is the certifiable standard specifying AIMS requirements on a Plan-Do-Check-Act basis.
+
+    '
+  see_also:
+  - ai-governance
+  - responsible-ai
+- slug: rag
+  term: Retrieval-augmented generation (RAG)
+  provenance: prac
+  definition: 'An architecture that supplies a language model with relevant documents retrieved
+    from an external knowledge store at inference time, grounding its output in that content.
+    RAG reduces some hallucination risk but introduces retrieval-layer attack surface (vector-store
+    poisoning, indirect prompt injection).
+
+    '
+  see_also:
+  - hallucination
+  - prompt-injection
+- slug: human-in-the-loop
+  term: Human in the loop
+  provenance: prac
+  definition: 'A control arrangement in which a human must review or approve an AI system''s
+    output before it takes effect (in the loop), or supervises and can intervene during operation
+    (on the loop). The EU AI Act''s human-oversight requirement is the regulatory expression
+    of this pattern.
+
+    '
+  see_also:
+  - human-oversight
+  - autonomy-gating
+- slug: nist-ai-rmf
+  term: NIST AI Risk Management Framework
+  provenance: std
+  definition: 'A voluntary framework (NIST AI 100-1, 2023) for managing risks of AI systems,
+    organised around four functions — Govern, Map, Measure, Manage — and a set of trustworthiness
+    characteristics. Widely used to operationalise what binding regimes such as the EU AI Act
+    require.
+
+    '
+  see_also:
+  - ai-rmf-functions
+  - trustworthy-ai
+- slug: ai-rmf-functions
+  term: Govern, Map, Measure, Manage
+  provenance: std
+  definition: 'The four core functions of the NIST AI RMF. Govern establishes a risk culture
+    and accountability; Map establishes context and identifies risks; Measure analyses and tracks
+    them; Manage prioritises and acts on them. Govern is cross-cutting.
+
+    '
+  see_also:
+  - nist-ai-rmf
+- slug: trustworthy-ai
+  term: Trustworthy AI characteristics
+  provenance: std
+  definition: 'The properties NIST associates with trustworthy AI: valid and reliable; safe;
+    secure and resilient; accountable and transparent; explainable and interpretable; privacy-enhanced;
+    and fair with harmful bias managed.
+
+    '
+  see_also:
+  - nist-ai-rmf
+  - explainability
+  - ai-bias
+- slug: iso-42001
+  term: ISO/IEC 42001
+  provenance: std
+  definition: 'The 2023 international standard specifying requirements for an Artificial Intelligence
+    Management System (AIMS): a management-system standard, certifiable and auditable, structured
+    on the Plan-Do-Check-Act cycle with a set of Annex A controls for responsible AI development
+    and use.
+
+    '
+  see_also:
+  - aims
+  - model-risk-management
+- slug: aims
+  term: AI Management System (AIMS)
+  provenance: std
+  definition: 'The organisational system of policies, roles, processes, and controls by which
+    an organisation governs its AI activities, as specified by ISO/IEC 42001. The management-system
+    analogue of an ISMS under ISO/IEC 27001.
+
+    '
+  see_also:
+  - iso-42001
+- slug: three-lines-of-defense
+  term: Three lines of defence
+  provenance: prac
+  definition: 'A governance model separating risk ownership (first line: the business), oversight
+    and challenge (second line: risk and compliance), and independent assurance (third line:
+    internal audit). Widely used to structure AI governance accountability.
+
+    '
+  see_also:
+  - model-risk-management
+- slug: model-drift
+  term: Model drift
+  provenance: prac
+  definition: 'Degradation of a deployed model''s performance over time as real-world data diverges
+    from training data (data drift) or as the relationship being modelled changes (concept drift).
+    A primary reason AI governance is a lifecycle, not a gate.
+
+    '
+  see_also:
+  - ai-lifecycle
+  - model-risk-management
+- slug: guardrails
+  term: Guardrails
+  provenance: prac
+  definition: 'Runtime controls that constrain an AI system''s inputs and outputs — input validation,
+    output filtering, content classifiers, allow/deny lists, and policy checks — applied around
+    the model rather than inside it.
+
+    '
+  see_also:
+  - red-teaming
+  - prompt-injection
+- slug: ai-bias
+  term: Algorithmic bias
+  provenance: prac
+  definition: 'Systematic and unfair discrimination in an AI system''s outputs, arising from
+    data, design, or use. Managing harmful bias is both a NIST trustworthiness characteristic
+    and a live obligation — e.g. the algorithmic fairness assessment expected of Significant
+    Data Fiduciaries under India''s DPDP Rules.
+
+    '
+  see_also:
+  - ai-fairness-assessment
+  - trustworthy-ai
+- slug: ai-fairness-assessment
+  term: Algorithmic fairness assessment
+  provenance: reg
+  definition: 'An assessment of whether an automated system produces fair, unbiased outcomes,
+    expected of Significant Data Fiduciaries under India''s DPDP Rules, 2025 as part of their
+    enhanced due-diligence duties. A key point where DPDP intersects AI governance.
+
+    '
+  see_also:
+  - significant-data-fiduciary
+  - ai-bias
+- slug: hallucination
+  term: Hallucination
+  provenance: prac
+  definition: 'A fluent, confident, but false or unsupported output from a generative model.
+    In the OWASP 2025 taxonomy the downstream risk is captured as Misinformation (LLM09).
+
+    '
+  see_also:
+  - rag
+  - guardrails
+- slug: shadow-ai
+  term: Shadow AI
+  provenance: prac
+  definition: 'AI tools and systems used within an organisation without the knowledge or approval
+    of its governance functions. The AI analogue of shadow IT and a primary reason a current-state
+    assessment begins with discovery.
+
+    '
+  see_also:
+  - ai-inventory
+- slug: ai-inventory
+  term: AI use-case inventory
+  provenance: prac
+  definition: 'A maintained register of an organisation''s AI systems and use cases, with owner,
+    purpose, data, risk tier, and lifecycle stage. The foundational artifact of any AI governance
+    programme — you cannot govern what you have not inventoried.
+
+    '
+  see_also:
+  - risk-tiering
+  - shadow-ai
+- slug: mlops
+  term: MLOps
+  provenance: prac
+  definition: 'The set of practices and tooling for reliably deploying, monitoring, and maintaining
+    machine-learning models in production. The delivery pipeline into which AI governance controls
+    are most durably embedded, so that governance runs automatically rather than as a separate
+    manual process.
+
+    '
+  see_also:
+  - ai-lifecycle
+  - model-drift
+- slug: multi-agent-system
+  term: Multi-agent system
+  provenance: prac
+  definition: 'An arrangement in which multiple AI agents, and the tools they call, interact
+    to accomplish a task - through orchestration, delegation, or agent-to-agent communication.
+    Multi-agent designs compound the excessive-agency risk surface and require governance of
+    the delegation chain, not just of each agent in isolation.
+
+    '
+  see_also:
+  - ai-agent
+  - autonomy-gating
+  - excessive-agency
+- slug: fria
+  term: Fundamental Rights Impact Assessment (FRIA)
+  provenance: reg
+  definition: An assessment required by Article 27 of the EU AI Act, before first use of certain
+    high-risk AI systems, of the impact their use may have on fundamental rights. Required of
+    deployers that are public bodies or private providers of public services, and of all deployers
+    of Annex III credit-scoring (5b) and life/health insurance (5c) systems. It documents the
+    use processes, affected persons, harm risks, human-oversight measures, and mitigations,
+    and is notified to the market surveillance authority; it complements a GDPR DPIA.
+  see_also:
+  - high-risk-ai-system
+  - dpia
+  - deployer
